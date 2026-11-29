@@ -9,6 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --wine: #8f0922; --wine-dark: #650719; --rose: #ed4269;
@@ -32,7 +36,6 @@
     .brand { display:flex; align-items:center; gap:12px; margin-left:auto; }
     .brand img { width:70px; height:70px; border-radius:50%; object-fit:cover; border:2px solid rgba(143,9,34,.15); box-shadow:0 6px 18px rgba(80,0,20,.12); }
     .brand-copy { text-align:center; }
-    .brand-name { font-family:"Great Vibes", cursive; font-size:38px; line-height:.95; color:var(--wine); white-space:nowrap; }
     .brand-tag { margin-top:7px; font:700 9px "DM Sans",sans-serif; letter-spacing:2.2px; color:var(--wine-dark); text-transform:uppercase; }
     .hero-grid { display:grid; grid-template-columns:1.18fr .92fr; gap:12px; max-width:1480px; margin:0 auto; padding:0 3.3%; }
     .hero-card { min-height:470px; position:relative; overflow:hidden; border-radius:18px; isolation:isolate; box-shadow:var(--shadow); }
@@ -1148,7 +1151,1292 @@ body{background:#f8eee5}
   html{scroll-behavior:auto}
 }
 
-  </style>
+  
+
+/* ============================================================
+   SALZ BOUQUET — PREMIUM GARDEN FINISH + SHAKE-SYNCED TAGLINE
+   This final layer intentionally overrides earlier experimental styles.
+   ============================================================ */
+.topbar{
+  min-height:112px !important;
+  padding:18px clamp(18px,4vw,66px) 25px !important;
+  gap:clamp(18px,3vw,42px) !important;
+  background:linear-gradient(180deg,rgba(255,251,244,.96),rgba(255,248,235,.78)) !important;
+  border-bottom:1px solid rgba(188,145,76,.30) !important;
+  box-shadow:0 8px 28px rgba(82,54,30,.055) !important;
+}
+.topbar::before{
+  left:4% !important;right:4% !important;bottom:9px !important;height:1px !important;
+  background:linear-gradient(90deg,transparent,rgba(190,148,76,.78),rgba(255,226,168,.9),rgba(190,148,76,.78),transparent) !important;
+}
+.topbar::after{
+  content:"✿" !important;bottom:-4px !important;font-size:19px !important;color:#c79b55 !important;
+  text-shadow:0 0 12px rgba(255,235,187,.95) !important;
+}
+.nav{
+  gap:clamp(10px,1.7vw,24px) !important;align-items:flex-start !important;
+  padding-top:5px !important;
+}
+.nav a{
+  position:relative !important;isolation:isolate !important;overflow:visible !important;
+  min-width:91px !important;padding:17px 19px 16px !important;
+  border:1px solid rgba(194,151,84,.52) !important;border-top:0 !important;
+  border-radius:0 0 27px 27px !important;
+  background:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,244,224,.88)) !important;
+  color:#654331 !important;
+  font:700 12px "DM Sans",sans-serif !important;letter-spacing:1px !important;
+  text-transform:uppercase !important;
+  box-shadow:0 9px 19px rgba(83,58,34,.09),inset 0 1px 0 rgba(255,255,255,.98) !important;
+  transform-origin:50% -24px !important;transition:transform .28s ease,box-shadow .28s ease,background .28s ease !important;
+}
+.nav a::before{
+  content:"" !important;position:absolute !important;top:-23px !important;left:50% !important;
+  width:1px !important;height:23px !important;transform:translateX(-50%) !important;
+  background:linear-gradient(#b88b4b,#e5c98e) !important;box-shadow:0 0 5px rgba(196,151,77,.25) !important;
+}
+.nav a::after{
+  content:"✿" !important;position:absolute !important;top:-32px !important;left:50% !important;
+  transform:translateX(-50%) !important;color:#c99c53 !important;font-size:15px !important;
+  text-shadow:0 1px 0 #fff,0 0 10px rgba(255,220,150,.85) !important;
+}
+.nav a:hover,.nav a.active{
+  color:#fffaf0 !important;
+  background:linear-gradient(155deg,#7a1831 0%,#a33b50 55%,#742039 100%) !important;
+  border-color:rgba(238,204,143,.92) !important;
+  box-shadow:0 13px 25px rgba(83,23,39,.22),0 0 0 3px rgba(255,244,218,.38),0 0 18px rgba(220,177,102,.28) !important;
+  transform:translateY(4px) rotate(-1.5deg) !important;
+}
+.nav a:hover::after,.nav a.active::after{color:#f2cb7f !important;filter:drop-shadow(0 0 5px #fff0c7) !important}
+.nav a:nth-child(2){margin-top:5px !important}
+.nav a:nth-child(3){margin-top:1px !important}
+.nav a:nth-child(4){margin-top:5px !important}
+
+/* Refined wordmark: crisp SALZ + graceful Bouquet, not the old single script word */
+.brand{gap:13px !important;align-items:center !important}
+.brand img{
+  width:72px !important;height:72px !important;border:3px solid #f0d9ac !important;
+  box-shadow:0 8px 23px rgba(70,40,25,.17),0 0 0 5px rgba(255,255,255,.48) !important;
+}
+.brand-copy{display:flex !important;flex-direction:column !important;align-items:flex-start !important;text-align:left !important;gap:1px !important}
+
+/* SALZ BOUQUET - LUXURY 3D GOLD LETTERING */
+
+
+
+.topbar.scrolled .brand-salz {
+  font-size: 27px !important;
+}
+
+.topbar.scrolled .brand-bouquet {
+  font-size: 39px !important;
+}
+
+.brand-tag{
+  margin:5px 0 0 2px !important;font:800 8px "DM Sans",sans-serif !important;
+  letter-spacing:2.5px !important;color:#526c3d !important;text-transform:uppercase !important;
+}
+
+/* Tagline is hidden between shakes and blooms only during the 3D shake window.
+   It is text-only: no background, panel, pill, border or box. */
+.hero-art{position:relative !important;isolation:isolate !important;perspective:1500px !important;overflow:visible !important}
+.hero-art>.hero-tagline{
+  position:absolute !important;top:5.5% !important;left:50% !important;right:auto !important;
+  z-index:80 !important;width:min(96%,650px) !important;max-width:650px !important;
+  margin:0 !important;padding:0 !important;display:block !important;
+  border:0 !important;border-radius:0 !important;background:none !important;background-image:none !important;
+  box-shadow:none !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;
+  text-align:center !important;pointer-events:none !important;
+  opacity:0;visibility:hidden;
+  transform:translate(-50%,22px) scale(.88);
+  animation:salzTaglineShakeBloom 7.2s ease-in-out infinite !important;
+  will-change:opacity,transform,filter !important;
+}
+.hero-tagline .tagline-kicker,.hero-tagline .tagline-rule{display:none !important}
+.hero-tagline strong{
+  display:inline-block !important;margin:0 !important;padding:0 !important;
+  color:#75152e !important;
+  font:600 clamp(27px,3vw,43px)/1.15 "Playfair Display",Georgia,serif !important;
+  letter-spacing:.15px !important;white-space:normal !important;text-wrap:balance !important;
+  text-shadow:0 2px 4px rgba(255,255,255,.98),0 0 13px rgba(255,232,176,.96),0 0 25px rgba(255,255,255,.72) !important;
+}
+@keyframes salzTaglineShakeBloom{
+  0%,28%{opacity:0;visibility:hidden;transform:translate(-50%,24px) scale(.84);filter:blur(7px)}
+  31%{opacity:.45;visibility:visible;transform:translate(-50%,9px) scale(.94);filter:blur(2px)}
+  36%,54%{opacity:1;visibility:visible;transform:translate(-50%,0) scale(1);filter:blur(0) drop-shadow(0 0 12px rgba(255,226,155,.72))}
+  61%{opacity:.72;visibility:visible;transform:translate(-50%,-8px) scale(1.025);filter:blur(1px)}
+  68%,100%{opacity:0;visibility:hidden;transform:translate(-50%,-18px) scale(1.06);filter:blur(6px)}
+}
+/* Keep the tagline's reveal synchronized with the bouquet's 31–39% shake. */
+.hero-bouquet{animation:premiumBouquetMotion 7.2s ease-in-out infinite !important}
+@media(max-width:1000px){
+  .topbar{gap:14px !important}
+  .nav{gap:8px !important}
+  .nav a{min-width:78px !important;padding:15px 12px 14px !important;font-size:10px !important}
+  .brand img{width:62px !important;height:62px !important}
+}
+@media(max-width:760px){
+  .topbar{padding:15px 12px 22px !important;gap:14px !important}
+  .brand{order:0 !important}
+  .brand-name{gap:6px !important}
+  .brand-salz{font-size:19px !important;letter-spacing:2px !important}
+  .brand-bouquet{font-size:34px !important}
+  .brand-tag{font-size:7px !important;letter-spacing:1.8px !important}
+  .nav{order:1 !important;width:100% !important;justify-content:center !important;gap:7px !important;padding-top:3px !important}
+  .nav a{min-width:70px !important;padding:13px 9px 12px !important;font-size:9px !important;letter-spacing:.6px !important}
+  .nav a::before{top:-15px !important;height:15px !important}
+  .nav a::after{top:-24px !important;font-size:12px !important}
+  .hero-art>.hero-tagline{top:3% !important;width:98% !important}
+  .hero-tagline strong{font-size:clamp(22px,6vw,31px) !important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art>.hero-tagline{animation:none !important;opacity:1 !important;visibility:visible !important;transform:translateX(-50%) !important}
+  .hero-bouquet{animation:none !important}
+}
+
+
+
+/* TAGLINE REPAIR: visible only during the bouquet's 3D shake.
+   Important: keyframe declarations deliberately contain no !important,
+   so the browser can animate opacity and visibility correctly. */
+.hero-art {
+  position:relative !important;
+  overflow:visible !important;
+  isolation:isolate !important;
+  perspective:1500px !important;
+}
+.hero-art > .hero-tagline {
+  position:absolute !important;
+  top:9% !important;
+  left:50% !important;
+  right:auto !important;
+  bottom:auto !important;
+  width:min(92%,620px) !important;
+  max-width:620px !important;
+  margin:0 !important;
+  padding:0 !important;
+  z-index:500 !important;
+  display:block !important;
+  text-align:center !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  background-image:none !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+  -webkit-backdrop-filter:none !important;
+  pointer-events:none !important;
+  opacity:0;
+  visibility:hidden;
+  transform:translate(-50%,22px) scale(.88);
+  animation:salzTaglineShakeReveal 7.2s ease-in-out infinite !important;
+  will-change:opacity,transform,filter;
+}
+.hero-art > .hero-tagline strong {
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  margin:0 auto !important;
+  color:#74152d !important;
+  font-family:"Playfair Display",Georgia,serif !important;
+  font-size:clamp(20px,2.15vw,32px) !important;
+  font-weight:700 !important;
+  line-height:1.18 !important;
+  letter-spacing:.1px !important;
+  white-space:normal !important;
+  overflow-wrap:normal !important;
+  text-wrap:balance !important;
+  text-shadow:0 1px 3px rgba(255,255,255,.98),0 0 12px rgba(255,239,194,.98),0 0 22px rgba(255,255,255,.7) !important;
+}
+@keyframes salzTaglineShakeReveal {
+  0%,28% {
+    opacity:0;
+    visibility:hidden;
+    transform:translate(-50%,22px) scale(.88);
+    filter:blur(6px);
+  }
+  31% {
+    opacity:.5;
+    visibility:visible;
+    transform:translate(-50%,8px) scale(.95);
+    filter:blur(2px);
+  }
+  35%,53% {
+    opacity:1;
+    visibility:visible;
+    transform:translate(-50%,0) scale(1);
+    filter:blur(0) drop-shadow(0 0 12px rgba(255,226,155,.8));
+  }
+  60% {
+    opacity:.72;
+    visibility:visible;
+    transform:translate(-50%,-7px) scale(1.02);
+    filter:blur(1px);
+  }
+  68%,100% {
+    opacity:0;
+    visibility:hidden;
+    transform:translate(-50%,-17px) scale(1.05);
+    filter:blur(5px);
+  }
+}
+/* Actual 3D bouquet movement: the shake occurs at 31–38%, matching the tagline reveal. */
+.hero-art .hero-bouquet {
+  animation:salzBouquetShakeLoop 7.2s ease-in-out infinite !important;
+  transform-origin:50% 82% !important;
+  will-change:transform,filter;
+}
+@keyframes salzBouquetShakeLoop {
+  0%,100% { transform:translateX(-50%) translate3d(0,0,38px) rotateY(-7deg) rotateX(2deg) rotateZ(0deg) scale(1); }
+  12% { transform:translateX(-50%) translate3d(0,-13px,65px) rotateY(5deg) rotateX(-2deg) rotateZ(1deg) scale(1.025); }
+  24% { transform:translateX(-50%) translate3d(0,-5px,48px) rotateY(9deg) rotateX(1deg) rotateZ(-1deg) scale(1.01); }
+  31% { transform:translateX(-50%) translate3d(-5px,-5px,55px) rotateY(-8deg) rotateZ(-2.8deg) scale(1.02); }
+  33% { transform:translateX(-50%) translate3d(6px,2px,65px) rotateY(8deg) rotateZ(3deg) scale(1.035); }
+  35% { transform:translateX(-50%) translate3d(-4px,-1px,58px) rotateY(-6deg) rotateZ(-2deg) scale(1.02); }
+  38% { transform:translateX(-50%) translate3d(3px,0,54px) rotateY(4deg) rotateZ(1.5deg) scale(1.015); }
+  48% { transform:translateX(-50%) translate3d(0,-18px,68px) rotateY(-4deg) rotateX(2deg) rotateZ(0deg) scale(1.035); }
+  70% { transform:translateX(-50%) translate3d(0,-8px,50px) rotateY(6deg) rotateX(-1deg) rotateZ(.7deg) scale(1.015); }
+}
+@media(max-width:760px) {
+  .hero-art > .hero-tagline {
+    top:6% !important;
+    width:min(94%,520px) !important;
+  }
+  .hero-art > .hero-tagline strong {
+    font-size:clamp(19px,5vw,27px) !important;
+  }
+}
+
+
+/* FINAL HERO LAYOUT: marquee headline, tagline + countdown left, copy right, bouquet right */
+.hero-grid { max-width:1540px !important; padding:0 2.2% !important; }
+.hero-card.hero-main {
+  min-height:700px !important;
+  height:auto !important;
+  display:grid !important;
+  grid-template-columns:minmax(245px,.78fr) minmax(270px,.9fr) minmax(390px,1.32fr) !important;
+  grid-template-rows:auto minmax(570px,1fr) !important;
+  align-items:center !important;
+  column-gap:clamp(16px,2vw,34px) !important;
+  row-gap:8px !important;
+  padding:12px clamp(18px,2.4vw,38px) 18px !important;
+  overflow:hidden !important;
+  background:
+    linear-gradient(90deg,rgba(255,250,239,.82) 0%,rgba(255,250,239,.60) 44%,rgba(255,250,239,.08) 100%),
+    url("assets/garden-background.png") center/cover no-repeat !important;
+}
+.headline-ribbon {
+  grid-column:1 / -1 !important;
+  grid-row:1 !important;
+  width:100% !important;
+  overflow:hidden !important;
+  position:relative !important;
+  z-index:8 !important;
+  border:1px solid rgba(211,164,91,.72) !important;
+  border-radius:999px !important;
+  padding:12px 0 !important;
+  background:linear-gradient(90deg,rgba(255,248,232,.88),rgba(255,237,218,.76),rgba(255,248,232,.88)) !important;
+  box-shadow:0 7px 22px rgba(94,30,36,.08),inset 0 1px rgba(255,255,255,.9) !important;
+}
+.headline-ribbon-track {
+  display:flex !important;
+  align-items:center !important;
+  width:max-content !important;
+  gap:70px !important;
+  white-space:nowrap !important;
+  animation:salzHeadlineMarquee 24s linear infinite !important;
+}
+.headline-ribbon-track span {
+  display:inline-flex !important;
+  align-items:center !important;
+  gap:18px !important;
+  color:#74152d !important;
+  font:600 clamp(20px,2.2vw,31px)/1.15 "Playfair Display",Georgia,serif !important;
+  letter-spacing:.3px !important;
+}
+.headline-ribbon-track i { color:#c99a4d !important; font-style:normal !important; font-size:.72em !important; }
+@keyframes salzHeadlineMarquee {
+  from { transform:translateX(0); }
+  to { transform:translateX(-50%); }
+}
+.hero-copy {
+  grid-column:1 !important;
+  grid-row:2 !important;
+  align-self:center !important;
+  width:100% !important;
+  max-width:none !important;
+  min-width:0 !important;
+  padding:24px 0 24px 4px !important;
+  z-index:6 !important;
+}
+.hero-copy .hero-tagline {
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:100% !important;
+  max-width:320px !important;
+  margin:0 0 30px !important;
+  padding:0 !important;
+  text-align:left !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(15px) scale(.96);
+  animation:salzLeftTaglineReveal 7.2s ease-in-out infinite !important;
+  z-index:12 !important;
+  pointer-events:none !important;
+}
+.hero-copy .hero-tagline .tagline-kicker {
+  display:block !important;
+  margin:0 0 7px !important;
+  color:#6d783f !important;
+  font:700 10px "DM Sans",sans-serif !important;
+  letter-spacing:2.1px !important;
+  text-transform:uppercase !important;
+}
+.hero-copy .hero-tagline strong {
+  display:block !important;
+  color:#74152d !important;
+  font:700 clamp(23px,2.1vw,31px)/1.2 "Playfair Display",Georgia,serif !important;
+  letter-spacing:0 !important;
+  white-space:normal !important;
+  text-wrap:balance !important;
+  text-shadow:0 1px 4px rgba(255,255,255,.95),0 0 13px rgba(255,245,221,.9) !important;
+}
+.hero-copy .hero-tagline .tagline-rule {
+  display:block !important;
+  margin-top:8px !important;
+  color:#c18c3e !important;
+  font-size:17px !important;
+}
+@keyframes salzLeftTaglineReveal {
+  0%,28% { opacity:0; visibility:hidden; transform:translateY(15px) scale(.96); filter:blur(5px); }
+  32% { opacity:.65; visibility:visible; transform:translateY(5px) scale(.99); filter:blur(1px); }
+  36%,55% { opacity:1; visibility:visible; transform:translateY(0) scale(1); filter:drop-shadow(0 0 10px rgba(255,224,150,.65)); }
+  62% { opacity:.72; visibility:visible; transform:translateY(-5px) scale(1.01); filter:blur(1px); }
+  69%,100% { opacity:0; visibility:hidden; transform:translateY(-13px) scale(1.03); filter:blur(5px); }
+}
+.hero-copy .bloom-countdown {
+  width:100% !important;
+  max-width:330px !important;
+  margin:0 !important;
+  position:relative !important;
+  z-index:8 !important;
+}
+.hero-text-right {
+  grid-column:2 !important;
+  grid-row:2 !important;
+  align-self:center !important;
+  position:relative !important;
+  z-index:5 !important;
+  min-width:0 !important;
+  padding:28px 4px !important;
+}
+.hero-text-right p {
+  max-width:440px !important;
+  margin:0 0 24px !important;
+  color:#54232a !important;
+  font:500 clamp(16px,1.35vw,20px)/1.75 "Playfair Display",Georgia,serif !important;
+  text-shadow:0 1px 5px rgba(255,255,255,.9) !important;
+}
+.hero-text-right .hero-actions {
+  display:flex !important;
+  flex-wrap:wrap !important;
+  gap:12px !important;
+}
+.hero-art {
+  grid-column:3 !important;
+  grid-row:2 !important;
+  min-width:0 !important;
+  min-height:570px !important;
+  height:100% !important;
+  padding:8px 0 0 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:visible !important;
+  perspective:1400px !important;
+}
+.hero-art .bouquet-stage {
+  width:100% !important;
+  min-height:540px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  position:relative !important;
+}
+.hero-art .hero-bouquet {
+  display:block !important;
+  width:min(100%,590px) !important;
+  max-height:590px !important;
+  height:auto !important;
+  object-fit:contain !important;
+  transform-origin:50% 82% !important;
+  animation:salzBouquetShakeLoop 7.2s ease-in-out infinite !important;
+  filter:drop-shadow(0 25px 22px rgba(65,28,30,.22)) !important;
+}
+@media(max-width:1100px) {
+  .hero-card.hero-main {
+    grid-template-columns:minmax(220px,.8fr) minmax(250px,1fr) !important;
+    grid-template-rows:auto auto !important;
+  }
+  .hero-copy { grid-column:1 !important; grid-row:2 !important; }
+  .hero-text-right { grid-column:2 !important; grid-row:2 !important; }
+  .hero-art {
+    grid-column:1 / -1 !important;
+    grid-row:3 !important;
+    min-height:420px !important;
+    height:420px !important;
+  }
+  .hero-art .bouquet-stage { min-height:400px !important; }
+  .hero-art .hero-bouquet { max-height:410px !important; width:min(75%,440px) !important; }
+}
+@media(max-width:700px) {
+  .hero-card.hero-main {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    gap:10px !important;
+    padding:12px 16px 20px !important;
+  }
+  .headline-ribbon { order:0 !important; padding:10px 0 !important; }
+  .headline-ribbon-track span { font-size:19px !important; }
+  .hero-copy { order:1 !important; padding:14px 2px 6px !important; }
+  .hero-copy .hero-tagline { max-width:100% !important; margin:0 0 18px !important; }
+  .hero-copy .hero-tagline strong { font-size:25px !important; }
+  .hero-copy .bloom-countdown { max-width:100% !important; }
+  .hero-text-right { order:2 !important; padding:8px 2px !important; }
+  .hero-text-right p { font-size:16px !important; line-height:1.6 !important; }
+  .hero-text-right .hero-actions { justify-content:flex-start !important; }
+  .hero-art { order:3 !important; min-height:340px !important; height:340px !important; }
+  .hero-art .bouquet-stage { min-height:330px !important; }
+  .hero-art .hero-bouquet { width:min(92%,340px) !important; max-height:340px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .headline-ribbon-track { animation:none !important; }
+  .hero-copy .hero-tagline { animation:none !important; opacity:1 !important; visibility:visible !important; transform:none !important; }
+}
+
+
+
+/* SALZ BOUQUET — MODERN IVORY HERO (clean layout based on the existing HTML) */
+:root {
+  --wine:#7d1834 !important;
+  --wine-dark:#5f1028 !important;
+  --cream:#fbf7ed !important;
+  --cream-2:#f3ead9 !important;
+  --gold:#c69a53 !important;
+  --ink:#4f2630 !important;
+}
+body,.site-shell { background:#fbf7ed !important; }
+.site-shell {
+  background:
+    radial-gradient(ellipse at 85% 16%,rgba(226,196,139,.20),transparent 31%),
+    radial-gradient(ellipse at 8% 82%,rgba(238,216,190,.30),transparent 34%),
+    #fbf7ed !important;
+}
+.hero-grid { max-width:1600px !important; padding:18px 2.4% 28px !important; }
+.hero-card.hero-main {
+  min-height:700px !important;
+  display:grid !important;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr) !important;
+  grid-template-rows:auto auto auto !important;
+  column-gap:clamp(22px,3vw,54px) !important;
+  row-gap:0 !important;
+  align-items:center !important;
+  padding:22px clamp(24px,4vw,64px) 30px !important;
+  overflow:hidden !important;
+  border:1px solid rgba(190,151,91,.35) !important;
+  border-radius:30px !important;
+  background:
+    radial-gradient(ellipse at 77% 48%,rgba(255,255,255,.96) 0%,rgba(255,255,255,.50) 25%,transparent 53%),
+    linear-gradient(115deg,#fffdf7 0%,#f8f1e4 52%,#f4ead9 100%) !important;
+  box-shadow:0 24px 70px rgba(91,53,39,.10),inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+.headline-ribbon {
+  grid-column:1 / -1 !important;
+  grid-row:1 !important;
+  align-self:start !important;
+  margin:0 0 22px !important;
+  padding:10px 0 !important;
+  border:1px solid rgba(198,154,83,.42) !important;
+  border-radius:999px !important;
+  background:rgba(255,253,247,.76) !important;
+  box-shadow:0 6px 20px rgba(100,65,39,.05) !important;
+  backdrop-filter:blur(10px) !important;
+}
+.headline-ribbon-track { gap:46px !important; animation-duration:32s !important; }
+.headline-ribbon-track span { color:#76203a !important; font-size:clamp(18px,1.8vw,26px) !important; }
+.hero-copy {
+  grid-column:1 !important;
+  grid-row:2 !important;
+  align-self:end !important;
+  width:100% !important;
+  max-width:620px !important;
+  min-width:0 !important;
+  padding:18px 0 8px !important;
+  z-index:5 !important;
+}
+.hero-copy .hero-tagline {
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:100% !important;
+  max-width:560px !important;
+  margin:0 0 24px !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  text-align:left !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  transform:none !important;
+  animation:none !important;
+}
+.hero-copy .hero-tagline .tagline-kicker {
+  display:block !important;
+  margin:0 0 12px !important;
+  color:#8a784d !important;
+  font:700 10px "DM Sans",sans-serif !important;
+  letter-spacing:2.8px !important;
+}
+.hero-copy .hero-tagline strong {
+  display:block !important;
+  max-width:560px !important;
+  color:#702039 !important;
+  font:600 clamp(38px,4.1vw,62px)/1.08 "Playfair Display",Georgia,serif !important;
+  letter-spacing:-1.2px !important;
+  text-shadow:none !important;
+}
+.hero-copy .hero-tagline .tagline-rule { margin-top:12px !important; color:#bd9656 !important; }
+.hero-copy .bloom-countdown {
+  position:relative !important;
+  left:auto !important; top:auto !important; right:auto !important; bottom:auto !important;
+  transform:none !important;
+  width:min(100%,490px) !important;
+  max-width:490px !important;
+  margin:0 !important;
+  padding:16px 18px 13px !important;
+  border:1px solid rgba(198,154,83,.48) !important;
+  border-radius:22px !important;
+  background:linear-gradient(135deg,#6e1732,#8b2946) !important;
+  box-shadow:0 12px 30px rgba(86,26,46,.18),inset 0 1px 0 rgba(255,255,255,.18) !important;
+  backdrop-filter:none !important;
+  animation:none !important;
+}
+.hero-copy .bloom-countdown::before,.hero-copy .bloom-countdown::after { font-size:18px !important; top:8px !important; }
+.hero-copy .bloom-countdown-title { font-size:10px !important; letter-spacing:1.5px !important; margin-bottom:10px !important; }
+.hero-copy .bloom-countdown-grid { gap:7px !important; }
+.hero-copy .bloom-time { padding:9px 4px 8px !important; border-radius:12px !important; }
+.hero-copy .bloom-time b { font-size:clamp(22px,2.2vw,30px) !important; }
+.hero-copy .bloom-time span { font-size:7px !important; }
+.hero-copy .bloom-countdown-date { margin-top:8px !important; }
+.hero-copy .bloom-countdown-foot { margin-top:7px !important; }
+.hero-text-right {
+  grid-column:1 !important;
+  grid-row:3 !important;
+  align-self:start !important;
+  width:100% !important;
+  max-width:590px !important;
+  min-width:0 !important;
+  padding:18px 0 12px !important;
+  z-index:5 !important;
+}
+.hero-text-right p {
+  max-width:560px !important;
+  margin:0 0 18px !important;
+  color:#5b3b3b !important;
+  font:400 clamp(15px,1.2vw,18px)/1.7 "DM Sans",sans-serif !important;
+  text-shadow:none !important;
+}
+.hero-text-right .hero-actions { gap:12px !important; }
+.hero-text-right .btn { padding:14px 23px !important; border-radius:999px !important; font-size:12px !important; }
+.hero-text-right .btn:first-child { background:#7d1834 !important; box-shadow:0 9px 22px rgba(125,24,52,.18) !important; }
+.hero-text-right .shop-now-btn { background:transparent !important; color:#7d1834 !important; border:1px solid rgba(125,24,52,.35) !important; box-shadow:none !important; }
+.hero-art {
+  grid-column:2 !important;
+  grid-row:2 / 4 !important;
+  align-self:stretch !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:600px !important;
+  height:100% !important;
+  padding:12px 0 0 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  position:relative !important;
+  overflow:visible !important;
+  perspective:1200px !important;
+}
+.hero-art::before {
+  content:"" !important;
+  position:absolute !important;
+  width:min(94%,640px) !important;
+  aspect-ratio:1 !important;
+  left:50% !important; top:50% !important;
+  transform:translate(-50%,-48%) !important;
+  border-radius:50% !important;
+  background:radial-gradient(circle,rgba(255,255,255,.98) 0%,rgba(244,226,196,.52) 48%,rgba(244,226,196,0) 72%) !important;
+  z-index:0 !important;
+}
+.hero-art .bouquet-stage {
+  position:relative !important;
+  inset:auto !important;
+  width:100% !important;
+  height:100% !important;
+  min-height:600px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:visible !important;
+  z-index:2 !important;
+}
+.hero-art .hero-bouquet {
+  position:relative !important;
+  left:auto !important; right:auto !important; bottom:auto !important;
+  display:block !important;
+  width:min(100%,680px) !important;
+  height:auto !important;
+  max-height:650px !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  margin:0 auto !important;
+  transform-origin:50% 85% !important;
+  animation:salzIvoryFloat 6s ease-in-out infinite !important;
+  filter:drop-shadow(0 28px 24px rgba(77,42,43,.20)) !important;
+}
+@keyframes salzIvoryFloat {
+  0%,100% { transform:translateY(0) rotate(-.5deg) scale(1); }
+  50% { transform:translateY(-12px) rotate(.7deg) scale(1.012); }
+}
+.hero-art .magic-spark { color:#c49a55 !important; text-shadow:0 0 12px rgba(255,255,255,.9) !important; }
+/* Keep the product photograph clean: no headline/countdown layered over it. */
+.hero-art > .hero-tagline,.hero-art .launch-glitter,.hero-art .bloom-countdown { display:none !important; }
+@media(max-width:1050px) {
+  .hero-card.hero-main { grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important; min-height:680px !important; padding:20px 28px 26px !important; }
+  .hero-copy { grid-column:1 !important; grid-row:2 !important; }
+  .hero-text-right { grid-column:1 !important; grid-row:3 !important; }
+  .hero-art { grid-column:2 !important; grid-row:2 / 4 !important; min-height:550px !important; }
+  .hero-art .bouquet-stage { min-height:550px !important; }
+}
+@media(max-width:700px) {
+  .hero-grid { padding:10px 10px 20px !important; }
+  .hero-card.hero-main { display:flex !important; flex-direction:column !important; align-items:stretch !important; min-height:0 !important; padding:12px 18px 20px !important; gap:0 !important; border-radius:22px !important; }
+  .headline-ribbon { order:0 !important; margin-bottom:8px !important; }
+  .headline-ribbon-track span { font-size:17px !important; }
+  .hero-copy { order:1 !important; width:100% !important; padding:22px 2px 6px !important; }
+  .hero-copy .hero-tagline { margin-bottom:18px !important; }
+  .hero-copy .hero-tagline strong { font-size:clamp(36px,10vw,48px) !important; }
+  .hero-copy .bloom-countdown { max-width:100% !important; }
+  .hero-text-right { order:2 !important; width:100% !important; padding:16px 2px 8px !important; }
+  .hero-text-right p { font-size:15px !important; }
+  .hero-art { order:3 !important; width:100% !important; min-height:390px !important; height:390px !important; padding:0 !important; }
+  .hero-art .bouquet-stage { min-height:390px !important; height:390px !important; }
+  .hero-art .hero-bouquet { width:min(100%,410px) !important; max-height:390px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-art .hero-bouquet { animation:none !important; }
+}
+
+/* CLASSY SALZ BOUQUET NAVIGATION */
+
+.topbar {
+    background: rgba(250, 246, 239, 0.92);
+    border-bottom: 1px solid rgba(153, 112, 77, 0.18);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    position: relative;
+    color: #713247 !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 0;
+    height: 1px;
+    background: #B18A5A;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+    width: 100%;
+}
+
+.nav a:hover {
+    color: #A77B50 !important;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 11px;
+        letter-spacing: 0.7px;
+    }
+}
+
+/* CLASSY SALZ BOUQUET NAVIGATION */
+
+.topbar {
+    background: rgba(250, 246, 239, 0.92);
+    border-bottom: 1px solid rgba(153, 112, 77, 0.18);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    position: relative;
+    color: #713247 !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 0;
+    height: 1px;
+    background: #B18A5A;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+    width: 100%;
+}
+
+.nav a:hover {
+    color: #A77B50 !important;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 11px;
+        letter-spacing: 0.7px;
+    }
+}
+/* Clean premium navigation */
+.topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 30px !important;
+  padding: 18px 5% !important;
+  background: #faf6ef !important;
+  border-bottom: 1px solid #e8ddcf !important;
+  box-shadow: 0 3px 14px rgba(70, 40, 30, 0.04) !important;
+}
+
+.brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 48px !important;
+  height: 48px !important;
+  object-fit: contain !important;
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+.nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 30px !important;
+}
+
+.nav a {
+  min-width: auto !important;
+  padding: 10px 0 !important;
+  color: #593b3d !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.2px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.nav a::before,
+.nav a::after {
+  display: none !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #a77b50 !important;
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column-reverse !important;
+    gap: 12px !important;
+    padding: 14px 12px !important;
+  }
+
+  .brand-name {
+    font-size: 24px !important;
+  }
+
+  .brand img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .nav {
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 20px !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: 0.7px !important;
+  }
+}
+
+/* SALZ BOUQUET — PREMIUM FLAT MENU */
+
+.topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 18px 5% !important;
+  gap: 30px !important;
+  background: #fbf8f2 !important;
+  border-bottom: 1px solid #dfc9a8 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 46px !important;
+  height: 46px !important;
+  object-fit: contain !important;
+}
+
+.brand-copy {
+  display: block !important;
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+.nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 32px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.nav a {
+  position: relative !important;
+  min-width: auto !important;
+  padding: 10px 0 !important;
+  color: #563c40 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.3px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: color 0.3s ease !important;
+}
+
+.nav a::before {
+  display: none !important;
+}
+
+.nav a::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 3px !important;
+  top: auto !important;
+  width: 0 !important;
+  height: 1px !important;
+  background: #b18a5a !important;
+  transition: width 0.3s ease !important;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100% !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #a77b50 !important;
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column-reverse !important;
+    gap: 12px !important;
+    padding: 14px 12px !important;
+  }
+
+  .brand-name {
+    font-size: 24px !important;
+  }
+
+  .brand img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  .nav {
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 22px !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: 0.7px !important;
+  }
+}
+
+/* =================================
+   SALZ BOUQUET — LUXURY 3D HEADER
+================================= */
+
+.topbar {
+  position: relative !important;
+  z-index: 50 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  min-height: 105px !important;
+  padding: 16px clamp(18px, 4vw, 65px) !important;
+  gap: 30px !important;
+  background: linear-gradient(
+    180deg, #fffaf1, #f8efe2
+  ) !important;
+  border: none !important;
+  border-bottom: 1px solid #d9bd8b !important;
+  border-radius: 0 !important;
+  box-shadow: 0 5px 18px rgba(80, 45, 30, .07) !important;
+}
+
+.topbar::before {
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: 2px !important;
+  background: linear-gradient(
+    90deg, #e7d3aa, #b58a48, #f4e5c3, #b58a48, #e7d3aa
+  ) !important;
+}
+
+.topbar::after {
+  display: none !important;
+}
+
+/* BRAND POSITION */
+
+.brand {
+  order: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 66px !important;
+  height: 66px !important;
+  object-fit: contain !important;
+  border-radius: 50% !important;
+  border: 2px solid #d8b777 !important;
+  box-shadow: 0 5px 12px rgba(70, 35, 25, .16) !important;
+}
+
+.brand-copy {
+  display: block !important;
+}
+
+.brand-name {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 7px !important;
+  white-space: nowrap !important;
+}
+
+
+.brand-bouquet {
+  font-family: "Great Vibes", cursive !important;
+  font-size: clamp(39px, 4vw, 53px) !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  color: #8e203d !important;
+  text-shadow:
+   0 0 1px rgba(255, 225, 210, 0.8),    0 2px 8px rgba(166, 80, 100, 0.25),    0 5px 16px rgba(117, 20, 44, 0.16) !important
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+/* CLEAN NAVIGATION */
+
+.nav {
+  order: 1 !important;
+  margin-left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: clamp(20px, 3vw, 42px) !important;
+  background: transparent !important;
+}
+
+.nav a {
+  position: relative !important;
+  min-width: auto !important;
+  margin: 0 !important;
+  padding: 12px 0 !important;
+  color: #593b3d !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transform: none !important;
+  transition: color .3s ease !important;
+}
+
+.nav a::before {
+  display: none !important;
+}
+
+.nav a::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: auto !important;
+  bottom: 3px !important;
+  width: 0 !important;
+  height: 2px !important;
+  background: #b58a48 !important;
+  transition: width .3s ease !important;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100% !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #8a263f !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column !important;
+    min-height: auto !important;
+    gap: 12px !important;
+    padding: 14px 10px 17px !important;
+  }
+
+  .brand {
+    order: 0 !important;
+  }
+
+  .brand img {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  .brand-salz {
+    font-size: 23px !important;
+  }
+
+  .brand-bouquet {
+    font-size: 36px !important;
+  }
+
+  .nav {
+    order: 1 !important;
+    width: 100% !important;
+    justify-content: center !important;
+    gap: clamp(13px, 4vw, 25px) !important;
+    flex-wrap: wrap !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: .5px !important;
+  }
+}
+/* SALZ BOUQUET - PREMIUM SCROLL HEADER */
+
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  transition: min-height .35s ease,
+              padding .35s ease,
+              box-shadow .35s ease,
+              background .35s ease !important;
+}
+
+/* Premium scrolling header */
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  transition: min-height .35s ease,
+              padding .35s ease,
+              box-shadow .35s ease !important;
+}
+
+.topbar.scrolled {
+  min-height: 72px !important;
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+  background: #fffaf1 !important;
+  box-shadow: 0 5px 20px rgba(65,30,30,.12) !important;
+}
+
+.topbar.scrolled .brand img {
+  width: 48px !important;
+  height: 48px !important;
+}
+
+.topbar.scrolled .brand-salz {
+  font-size: 27px !important;
+}
+
+.topbar.scrolled .brand-bouquet {
+  font-size: 39px !important;
+}
+/* Brand container */
+.brand-name {
+    display: flex !important;
+    align-items: baseline !important;
+    gap: 7px !important;
+    white-space: nowrap !important;
+
+    font-family: "Bodoni Moda", Georgia, serif !important;
+    font-size: clamp(30px, 2.8vw, 40px) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px !important;
+    line-height: 1 !important;
+
+    color: #75142c !important;
+    text-transform: none !important;
+
+    text-shadow:
+        0 0 1px rgba(255, 225, 210, 0.8),    0 2px 8px rgba(166, 80, 100, 0.25),    0 5px 16px rgba(117, 20, 44, 0.16) !important
+}
+
+/* Salz */
+.brand-salz {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-weight: 700 !important;
+    color: #75142c !important;
+}
+
+/* Bouquet */
+.brand-bouquet {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-weight: 500 !important;
+    color: #a75c64 !important;
+}
+
+/* Brand tagline */
+.brand-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 2px !important;
+}
+/* Brand tagline / subtitle */
+.brand-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 2px !important;
+}
+</style>
 </head>
 <body>
 <div class="site-shell">
@@ -1156,12 +2444,19 @@ body{background:#f8eee5}
     <nav class="nav" aria-label="Main navigation">
       <a class="active" href="#home">Home</a>
       <a href="#collection">Collection</a>
-      <a href="#launch">Launch</a>
       <a href="#about">About</a>
     </nav>
     <a class="brand" href="#home" aria-label="Salz Bouquet home">
-      <img data-image="logo" src="assets/salz-bouquet-logo.jpg" alt="Salz Bouquet brand logo">
-      <span class="brand-copy"><span class="brand-name">Salz Bouquet</span><span class="brand-tag">Make every moment special</span></span>
+      <img data-image="logo"
+       src="assets/salz-bouquet-logo.jpg"
+       alt="Salz Bouquet logo">
+
+      <span class="brand-copy">
+        <span class="brand-name">
+          <span class="brand-salz">Salz</span>
+            <em class="brand-bouquet">Bouquet</em>
+          </span>
+        </span>
     </a>
   </header>
 
@@ -1169,34 +2464,44 @@ body{background:#f8eee5}
     <section class="hero-grid" aria-label="Salz Bouquet handmade bouquet collection">
       <article class="hero-card hero-main">
         <span class="edit-hint">Change the bouquet photo in Customize Photos</span>
+
+        <div class="headline-ribbon" aria-label="Salz Bouquet handmade gifts">
+          <div class="headline-ribbon-track">
+            <span>Handmade With Love <i>✦</i> Beautiful Pipe Cleaner Bouquets <i>✦</i> Make Every Moment Special</span>
+            <span aria-hidden="true">Handmade With Love <i>✦</i> Beautiful Pipe Cleaner Bouquets <i>✦</i> Make Every Moment Special</span>
+          </div>
+        </div>
+
+
         <div class="hero-copy">
-          <h1>A Little Love,<br>Wrapped in</h1>
-          <span class="script-word">Flowers.</span>
-          <p>Every flower tells a story. Every gift carries a feeling. Discover beautiful handmade bouquets and thoughtful gifts, created to make your special moments even more memorable.</p>
+          <div class="hero-tagline" aria-label="Make every moment special">
+            <span class="tagline-kicker">Handmade with love</span>
+            <strong>Make Every Moment Special</strong>
+            <span class="tagline-rule">✦ ✿ ✦</span>
+          </div>
 
-                      <div class="bloom-countdown" id="launchCountdown" aria-live="polite">
-              <div class="bloom-countdown-title">✿ COUNTDOWN TO OUR OFFICIAL LAUNCH ✿</div>
-              <div class="bloom-countdown-grid">
-                <div class="bloom-time"><b id="days">00</b><span>Days</span></div>
-                <div class="bloom-time"><b id="hours">00</b><span>Hours</span></div>
-                <div class="bloom-time"><b id="minutes">00</b><span>Minutes</span></div>
-                <div class="bloom-time"><b id="seconds">00</b><span>Seconds</span></div>
-              </div>
-              <div class="bloom-countdown-date">01 DECEMBER 2026 · 12:00 AM IST</div>
-              <div class="bloom-countdown-foot">A little magic is about to bloom</div>
+          <div class="bloom-countdown" id="launchCountdown" aria-live="polite">
+            <div class="bloom-countdown-title">✿ COUNTDOWN TO OUR OFFICIAL LAUNCH ✿</div>
+            <div class="bloom-countdown-grid">
+              <div class="bloom-time"><b id="days">00</b><span>Days</span></div>
+              <div class="bloom-time"><b id="hours">00</b><span>Hours</span></div>
+              <div class="bloom-time"><b id="minutes">00</b><span>Minutes</span></div>
+              <div class="bloom-time"><b id="seconds">00</b><span>Seconds</span></div>
             </div>
+            <div class="bloom-countdown-date">01 DECEMBER 2026 · 12:00 AM IST</div>
+            <div class="bloom-countdown-foot">A little magic is about to bloom</div>
+          </div>
+        </div>
 
+        <div class="hero-text-right">
+          <p>Every flower tells a story. Every gift carries a feeling. Discover beautiful handmade bouquets and thoughtful gifts, created to make your special moments even more memorable.</p>
           <div class="hero-actions">
             <a class="btn" href="#collection">EXPLORE OUR COLLECTION <span>→</span></a>
             <a class="btn shop-now-btn is-locked" id="shopNowButton" href="#" aria-disabled="true" tabindex="-1">SHOP NOW <span>✦</span></a>
           </div>
         </div>
+
         <div class="hero-art" aria-label="Salz Bouquet signature floral arrangement">
-          <div class="hero-tagline" aria-label="Make every moment special">
-            <span class="tagline-kicker">A little magic, made by hand</span>
-            <strong>Make Every Moment Special</strong>
-            <span class="tagline-rule">✦ &nbsp; ✿ &nbsp; ✦</span>
-          </div>
           <div class="bouquet-stage">
             <div class="petal-shower" aria-hidden="true"></div>
             <span class="magic-spark spark-a">✦</span>
@@ -1529,6 +2834,66 @@ body{background:#f8eee5}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',paintLaunchCountdown);else paintLaunchCountdown();
   window.setInterval(paintLaunchCountdown,1000);
 })();
+</script>
+
+
+<script>
+/* Page-wide petal drizzle: petals fall across the whole browser window. */
+(function () {
+  const layer = document.createElement('div');
+  layer.className = 'page-petal-layer';
+  layer.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(layer);
+
+  const palette = [
+    ['#fff0f5','#f6b7cc','#d96d91'],
+    ['#fff7ee','#f7d4d8','#df9da9'],
+    ['#ffeaf1','#f3a6bf','#cf5f83'],
+    ['#fff5df','#f6d8a7','#d9a35f']
+  ];
+  const count = window.matchMedia('(max-width: 760px)').matches ? 24 : 38;
+  for (let i = 0; i < count; i++) {
+    const petal = document.createElement('span');
+    petal.className = 'page-petal';
+    const colors = palette[i % palette.length];
+    const width = 9 + Math.random() * 13;
+    const duration = 7 + Math.random() * 9;
+    const delay = -(Math.random() * duration);
+    const drift = (Math.random() * 28 - 14).toFixed(1) + 'vw';
+    const driftEnd = (Math.random() * 45 - 22.5).toFixed(1) + 'vw';
+    const spin = (Math.random() * 520 + 180).toFixed(0) + 'deg';
+    const spinEnd = (Math.random() * 900 + 360).toFixed(0) + 'deg';
+    petal.style.setProperty('--petal-x', (Math.random() * 100).toFixed(2) + 'vw');
+    petal.style.setProperty('--petal-width', width.toFixed(1) + 'px');
+    petal.style.setProperty('--petal-height', (width * (1.35 + Math.random() * .55)).toFixed(1) + 'px');
+    petal.style.setProperty('--petal-duration', duration.toFixed(2) + 's');
+    petal.style.setProperty('--petal-delay', delay.toFixed(2) + 's');
+    petal.style.setProperty('--petal-drift', drift);
+    petal.style.setProperty('--petal-drift-end', driftEnd);
+    petal.style.setProperty('--petal-spin', spin);
+    petal.style.setProperty('--petal-spin-end', spinEnd);
+    petal.style.setProperty('--petal-opacity', (0.48 + Math.random() * .4).toFixed(2));
+    petal.style.setProperty('--petal-light', colors[0]);
+    petal.style.setProperty('--petal-main', colors[1]);
+    petal.style.setProperty('--petal-dark', colors[2]);
+    layer.appendChild(petal);
+  }
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const header = document.querySelector('.topbar');
+
+  if (!header) return;
+
+  function updateHeader() {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  }
+
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
+});
 </script>
 
 </body>
