@@ -2497,7 +2497,7 @@ body,.site-shell { background:#fbf7ed !important; }
           <p>Every flower tells a story. Every gift carries a feeling. Discover beautiful handmade bouquets and thoughtful gifts, created to make your special moments even more memorable.</p>
           <div class="hero-actions">
             <a class="btn" href="#collection">EXPLORE OUR COLLECTION <span>→</span></a>
-            <a class="btn shop-now-btn is-locked" id="shopNowButton" href="#" aria-disabled="true" tabindex="-1">SHOP NOW <span>✦</span></a>
+            <a class="btn shop-now-btn is-locked" id="shopNowButton" href="https://yentto.com/s/salzbouquet" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">SHOP NOW <span>✦</span></a>
           </div>
         </div>
 
@@ -2823,11 +2823,19 @@ body,.site-shell { background:#fbf7ed !important; }
     const shop=byId('shopNowButton');
     if(!box) return;
     const left=launchTime-Date.now();
+    const editorButton=byId('editorToggle');
+    const editorPanel=byId('editPanel');
     if(left<=0){
       if(!box.dataset.live){box.dataset.live='1';box.innerHTML='<div class="bloom-live">✿ WE ARE LIVE! ✿</div><div class="bloom-countdown-foot">Our flowers are ready to make your moments special</div>';}
       if(shop){shop.classList.remove('is-locked');shop.classList.add('is-live');shop.removeAttribute('aria-disabled');shop.removeAttribute('tabindex');}
+      // Disable photo customization from the launch moment onward.
+      if(editorButton) editorButton.hidden=true;
+      if(editorPanel){editorPanel.hidden=true;editorPanel.classList.remove('open');editorPanel.setAttribute('inert','');}
       return;
     }
+    // Keep photo customization available before launch.
+    if(editorButton) editorButton.hidden=false;
+    if(editorPanel){editorPanel.hidden=false;editorPanel.removeAttribute('inert');}
     const vals={days:Math.floor(left/86400000),hours:Math.floor(left%86400000/3600000),minutes:Math.floor(left%3600000/60000),seconds:Math.floor(left%60000/1000)};
     Object.entries(vals).forEach(([id,val])=>{const el=byId(id);if(el)el.textContent=String(val).padStart(2,'0');});
   }
