@@ -1,0 +1,2867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f0922">
+  <meta name="description" content="Salz Bouquet — handmade bouquets and thoughtful gifts. Make every moment special.">
+  <title>Salz Bouquet | Make Every Moment Special</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --wine: #8f0922; --wine-dark: #650719; --rose: #ed4269;
+      --cream: #fff5ee; --cream-2: #fbe8df; --gold: #d99b42;
+      --ink: #5e101b; --muted: #7c4b4b; --white: #fff;
+      --shadow: 0 18px 50px rgba(89, 16, 28, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--cream); font-family: "Playfair Display", Georgia, serif; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; text-decoration: none; }
+    .site-shell { overflow: hidden; background:
+      radial-gradient(ellipse at 4% 20%, rgba(255,190,192,.28), transparent 26%),
+      radial-gradient(ellipse at 96% 52%, rgba(255,211,183,.30), transparent 24%),
+      var(--cream); }
+    .topbar { min-height: 88px; max-width: 1480px; margin: auto; padding: 14px 4.5%; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .nav { display:flex; align-items:center; gap:clamp(16px,3vw,42px); font-size:15px; font-weight:600; }
+    .nav a { padding: 11px 17px; border-radius: 30px; transition:.2s; }
+    .nav a:hover, .nav a.active { background:var(--wine); color:white; }
+    .brand { display:flex; align-items:center; gap:12px; margin-left:auto; }
+    .brand img { width:70px; height:70px; border-radius:50%; object-fit:cover; border:2px solid rgba(143,9,34,.15); box-shadow:0 6px 18px rgba(80,0,20,.12); }
+    .brand-copy { text-align:center; }
+    .brand-tag { margin-top:7px; font:700 9px "DM Sans",sans-serif; letter-spacing:2.2px; color:var(--wine-dark); text-transform:uppercase; }
+    .hero-grid { display:grid; grid-template-columns:1.18fr .92fr; gap:12px; max-width:1480px; margin:0 auto; padding:0 3.3%; }
+    .hero-card { min-height:470px; position:relative; overflow:hidden; border-radius:18px; isolation:isolate; box-shadow:var(--shadow); }
+    .hero-main { background:linear-gradient(90deg,rgba(255,241,232,.98) 0%,rgba(255,241,232,.93) 42%,rgba(255,241,232,.05) 73%),url("assets/hero-bouquet.jpg") center right/cover; }
+    .hero-copy { position:relative; z-index:2; max-width:470px; padding:46px 4.5%; }
+    h1 { margin:0; font-size:clamp(34px,4vw,55px); line-height:1.08; font-weight:500; letter-spacing:-1.5px; }
+    .script-word { display:block; color:var(--rose); font:clamp(58px,6vw,84px)/1.05 "Great Vibes",cursive; margin:0 0 8px 24px; }
+    .hero-copy p { max-width:390px; font-size:16px; line-height:1.55; margin:12px 0 18px; }
+    .launch-date { display:inline-flex; align-items:center; gap:12px; border:1px solid var(--gold); border-radius:16px; padding:10px 19px; background:rgba(255,250,245,.8); margin:0 0 14px; }
+    .launch-date strong { display:block; font-size:21px; font-weight:600; }
+    .launch-date small { display:block; font:700 10px "DM Sans",sans-serif; letter-spacing:1.3px; }
+    .date-icon { font-size:27px; }
+    .btn { display:inline-flex; justify-content:center; align-items:center; gap:10px; border:0; border-radius:30px; padding:13px 25px; background:var(--wine); color:white; font:700 13px "DM Sans",sans-serif; letter-spacing:.2px; cursor:pointer; box-shadow:0 8px 18px rgba(143,9,34,.18); transition:transform .2s,background .2s; }
+    .btn:hover { transform:translateY(-2px); background:var(--wine-dark); }
+    .hero-offer { background:linear-gradient(90deg,rgba(94,0,15,.56),rgba(116,0,20,.63)),url("assets/red-roses.jpg") center/cover; color:white; display:flex; align-items:center; justify-content:center; text-align:center; }
+    .offer-inner { width:min(92%,470px); padding:32px 20px; }
+    .offer-inner .eyebrow { font:700 11px "DM Sans",sans-serif; letter-spacing:2.4px; text-transform:uppercase; color:#ffe0a8; }
+    .offer-inner h2 { font-size:clamp(29px,3.2vw,43px); font-weight:500; line-height:1.1; margin:10px 0 0; }
+    .offer-script { font:clamp(48px,5vw,65px)/1.1 "Great Vibes",cursive; color:#ffdda0; }
+    .gold-rule { display:flex; align-items:center; gap:12px; justify-content:center; color:#ffdb9d; margin:13px 0 8px; }
+    .gold-rule:before,.gold-rule:after { content:""; height:1px; width:28%; background:#e5ae5b; }
+    .offer-inner p { font-size:16px; line-height:1.5; margin:8px auto 16px; max-width:360px; }
+    .countdown { display:grid; grid-template-columns:repeat(4,1fr); gap:9px; margin:18px 0; }
+    .time-box { border-radius:15px; background:#fff3e9; color:var(--wine); padding:11px 4px 9px; }
+    .time-box b { display:block; font-size:32px; line-height:1.05; font-weight:500; }
+    .time-box span { font:700 9px "DM Sans",sans-serif; text-transform:uppercase; letter-spacing:.7px; }
+    .offer-ribbon { display:inline-block; background:var(--wine); padding:10px 24px; border-radius:6px; font-size:18px; margin:0 0 8px; box-shadow:0 7px 18px #42000d55; }
+    .offer-inner .fine { font-size:13px; font-style:italic; margin:0 0 16px; }
+    .btn-outline { background:transparent; border:1px solid #f2c477; }
+    .intro { max-width:1100px; margin:0 auto; text-align:center; padding:27px 24px 22px; }
+    .section-kicker { display:flex; align-items:center; justify-content:center; gap:16px; color:var(--wine); font:700 12px "DM Sans",sans-serif; letter-spacing:1.6px; text-transform:uppercase; }
+    .section-kicker:before,.section-kicker:after { content:""; width:150px; height:1px; background:var(--gold); }
+    .intro h2 { margin:3px 0 2px; font-size:clamp(29px,3vw,39px); font-weight:500; }
+    .intro p { max-width:820px; margin:0 auto; font-size:16px; line-height:1.45; }
+    .collection-wrap { max-width:1480px; margin:0 auto 0; padding:0 3.3% 22px; }
+    .collection-panel { background:rgba(255,245,238,.92); border-radius:70px 70px 48px 48px; padding:18px 22px 20px; display:grid; grid-template-columns:1.1fr repeat(4,1fr); gap:12px; align-items:stretch; box-shadow:0 12px 40px rgba(117,31,36,.07); }
+    .collection-copy { display:flex; flex-direction:column; justify-content:center; text-align:center; padding:12px 22px; }
+    .collection-copy .mini { font:700 10px "DM Sans",sans-serif; letter-spacing:1.5px; text-transform:uppercase; }
+    .collection-copy h2 { font-size:clamp(23px,2.5vw,34px); line-height:1.12; margin:10px 0; font-weight:500; }
+    .collection-copy p { font-size:13px; line-height:1.5; margin:0; }
+    .flower-card { position:relative; min-height:190px; overflow:hidden; border-radius:15px; background:#f1d6ca; }
+    .flower-card img { width:100%; height:100%; min-height:190px; object-fit:cover; display:block; transition:transform .5s; }
+    .flower-card:hover img { transform:scale(1.06); }
+    .flower-card span { position:absolute; left:12px; bottom:12px; padding:7px 12px; background:rgba(255,248,242,.92); color:var(--wine); border-radius:20px; font:700 11px "DM Sans",sans-serif; }
+    footer { background:linear-gradient(110deg,#85091f,#a00e2d); color:#fff7ef; padding:23px 5%; }
+    .footer-inner { max-width:1350px; margin:auto; display:grid; grid-template-columns:1.1fr 1.3fr 1fr 1.3fr; gap:24px; align-items:center; }
+    .footer-logo { font:42px "Great Vibes",cursive; }
+    .footer-col { border-left:1px solid rgba(255,240,225,.7); padding-left:26px; font-size:13px; line-height:1.5; }
+    .socials { display:flex; gap:14px; align-items:center; }
+    .socials a { display:grid; place-items:center; width:42px; height:42px; border:1px solid #fff3e8; border-radius:50%; font:700 12px "DM Sans",sans-serif; text-decoration:none; color:#fff; }
+    .socials .instagram-link { width:auto; min-width:42px; padding:0 12px; display:flex; gap:9px; border-radius:24px; background:linear-gradient(135deg,#833ab4,#fd1d1d 55%,#fcb045); border:1px solid rgba(255,255,255,.75); }
+    .instagram-link svg { width:22px; height:22px; display:block; flex:0 0 auto; }
+    .instagram-handle { font-size:12px; font-weight:700; letter-spacing:.2px; }
+    .socials .whatsapp-link { background:#25D366; color:#fff; border-color:#25D366; transition:transform .2s ease, box-shadow .2s ease; }
+    .socials .whatsapp-link:hover { transform:translateY(-2px); box-shadow:0 5px 16px rgba(37,211,102,.35); }
+    .whatsapp-link svg { width:23px; height:23px; display:block; }
+    .copyright { text-align:right; }
+    @media(max-width:900px) {
+      .topbar { flex-wrap:wrap; justify-content:center; }
+      .brand { margin:0; }
+      .hero-grid { grid-template-columns:1fr; }
+      .hero-card { min-height:430px; }
+      .collection-panel { grid-template-columns:repeat(2,1fr); border-radius:35px; }
+      .collection-copy { grid-column:1/-1; }
+      .footer-inner { grid-template-columns:1fr 1fr; }
+      .footer-col { border-left:0; padding-left:0; }
+    }
+    @media(max-width:560px) {
+      .topbar { padding:12px 4%; gap:12px; }
+      .nav { width:100%; justify-content:center; gap:4px; font-size:12px; }
+      .nav a { padding:9px 11px; }
+      .brand img { width:58px; height:58px; }
+      .brand-name { font-size:32px; }
+      .hero-grid { padding:0 12px; }
+      .hero-card { min-height:480px; }
+      .hero-main { background:linear-gradient(90deg,rgba(255,241,232,.98),rgba(255,241,232,.85) 58%,rgba(255,241,232,.24)),url("assets/hero-bouquet.jpg") 62% center/cover; }
+      .hero-copy { padding:34px 23px; }
+      .hero-copy p { max-width:310px; font-size:14px; }
+      .offer-inner { padding:24px 8px; }
+      .time-box b { font-size:25px; }
+      .time-box span { font-size:8px; }
+      .intro { padding:25px 15px; }
+      .section-kicker { font-size:10px; gap:8px; }
+      .section-kicker:before,.section-kicker:after { width:40px; }
+      .intro p { font-size:14px; }
+      .collection-wrap { padding:0 12px 16px; }
+      .collection-panel { padding:18px; gap:9px; }
+      .flower-card,.flower-card img { min-height:155px; }
+      .footer-inner { grid-template-columns:1fr; text-align:center; gap:12px; }
+      .footer-col { text-align:center; }
+      .socials { justify-content:center; }
+      .copyright { text-align:center; }
+    }
+
+    /* Single unified launch hero */
+    .hero-grid {
+      display:block;
+      max-width:1480px;
+      margin:0 auto;
+      padding:0 3.3%;
+    }
+    .hero-card.hero-main {
+      min-height:650px;
+      border-radius:24px;
+      position:relative;
+      overflow:hidden;
+      display:grid;
+      grid-template-columns:minmax(0, 1.02fr) minmax(360px, .98fr);
+      align-items:center;
+      background:
+        radial-gradient(ellipse at 85% 45%, rgba(255,210,216,.62), transparent 42%),
+        linear-gradient(115deg, #fff5ee 0%, #fbe7df 100%);
+      box-shadow:var(--shadow);
+    }
+    .hero-copy {
+      max-width:760px;
+      padding:46px 5.5%;
+      position:relative;
+      z-index:2;
+    }
+    .hero-art {
+      min-height:610px;
+      height:100%;
+      position:relative;
+      display:flex;
+      align-items:flex-end;
+      justify-content:center;
+      padding:80px 12px 0;
+      isolation:isolate;
+    }
+    .hero-art::before {
+      content:"";
+      position:absolute;
+      width:min(88%,540px);
+      aspect-ratio:1;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(255,255,255,.92), rgba(255,224,225,.52) 58%, transparent 72%);
+      bottom:0; left:50%; transform:translateX(-50%);
+      z-index:-1;
+    }
+    .hero-bouquet {
+      display:block;
+      width:min(100%,560px);
+      max-height:570px;
+      height:auto;
+      object-fit:contain;
+      object-position:center bottom;
+      filter:drop-shadow(0 22px 22px rgba(97,24,44,.17));
+      transform-origin:50% 90%;
+      animation: bouquetReveal 1.4s cubic-bezier(.2,.8,.2,1) both, bouquetFloat 5s ease-in-out 1.4s infinite;
+    }
+    .arc-tagline {
+      position:absolute;
+      top:18px;
+      left:50%;
+      transform:translateX(-50%);
+      width:min(100%,560px);
+      height:160px;
+      overflow:visible;
+      z-index:3;
+      animation: taglineReveal 1.3s ease-out both;
+    }
+    .arc-tagline text {
+      fill:#8f0922;
+      font-family:"Great Vibes", cursive;
+      font-size:35px;
+      letter-spacing:.6px;
+    }
+    .hero-sparkle {
+      position:absolute;
+      color:#d99b42;
+      font-size:23px;
+      animation:sparkle 3s ease-in-out infinite;
+      z-index:3;
+    }
+    .hero-sparkle.one { top:36%; left:8%; }
+    .hero-sparkle.two { top:49%; right:8%; animation-delay:1.2s; }
+    @keyframes bouquetReveal {
+      from { opacity:0; transform:translateY(55px) scale(.82) rotate(-5deg); }
+      to { opacity:1; transform:translateY(0) scale(1) rotate(0); }
+    }
+    @keyframes bouquetFloat {
+      0%,100% { transform:translateY(0) rotate(0); }
+      50% { transform:translateY(-13px) rotate(1deg); }
+    }
+    @keyframes taglineReveal {
+      from { opacity:0; transform:translate(-50%,-16px); }
+      to { opacity:1; transform:translate(-50%,0); }
+    }
+    @keyframes sparkle {
+      0%,100% { opacity:.45; transform:scale(.8) rotate(0); }
+      50% { opacity:1; transform:scale(1.2) rotate(25deg); }
+    }
+    .launch-live { text-align:center; color:var(--wine); font:700 clamp(26px,4vw,42px) "Playfair Display",serif; letter-spacing:2px; padding:12px; }
+    .hero-copy h1 { max-width:650px; }
+    .hero-copy > p { max-width:570px; }
+    .main-countdown {
+      margin-top:26px;
+      max-width:660px;
+      padding:18px 20px 16px;
+      border:1px solid rgba(217,155,66,.72);
+      border-radius:20px;
+      background:rgba(255,249,243,.86);
+      backdrop-filter:blur(8px);
+      box-shadow:0 12px 30px rgba(89,16,28,.10);
+    }
+    .main-countdown .countdown-heading {
+      text-align:center;
+      color:var(--wine);
+      font:700 11px "DM Sans",sans-serif;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      margin:0 0 13px;
+    }
+    .main-countdown .countdown {
+      margin:0;
+      gap:10px;
+    }
+    .main-countdown .time-box {
+      flex:1;
+      min-width:0;
+      border:1px solid rgba(217,155,66,.32);
+      box-shadow:0 5px 15px rgba(89,16,28,.06);
+    }
+    .main-countdown .time-box b { font-size:34px; font-weight:900; }
+    .launch-offer-line {
+      margin:13px 0 0;
+      text-align:center;
+      color:var(--wine);
+      font-size:14px;
+      font-weight:600;
+    }
+    .launch-offer-line span { color:#b17b2e; }
+    .launch-live {
+      text-align:center;
+      color:var(--wine);
+      font:700 clamp(26px,4vw,42px) "Playfair Display",serif;
+      letter-spacing:2px;
+      padding:12px;
+    }
+    .hero-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:17px; }
+    @media(max-width:900px) {
+      .hero-grid { padding:0 16px; }
+      .hero-card.hero-main { grid-template-columns:1fr 1fr; min-height:620px; }
+      .hero-copy { max-width:680px; padding-left:5%; padding-right:2%; }
+      .hero-art { min-height:570px; }
+      .arc-tagline { top:34px; }
+    }
+    @media(max-width:650px) {
+      .hero-card.hero-main { display:flex; flex-direction:column; min-height:0; }
+      .hero-copy { padding:32px 21px 8px; width:100%; }
+      .hero-copy h1 { font-size:37px; }
+      .hero-copy .script-word { font-size:61px; margin-left:8px; }
+      .hero-copy > p { font-size:14px; }
+      .main-countdown { padding:14px 10px 12px; margin-top:18px; }
+      .main-countdown .countdown { gap:6px; }
+      .main-countdown .time-box { padding:11px 3px 9px; border-radius:12px; }
+      .main-countdown .time-box b { font-size:25px; font-weight:900; }
+      .main-countdown .time-box span { font-size:8px; }
+      .launch-offer-line { font-size:12px; }
+      .hero-art { width:100%; min-height:390px; height:390px; padding:72px 12px 0; }
+      .hero-bouquet { max-height:340px; width:min(100%,390px); }
+      .arc-tagline { top:0; width:min(100%,420px); height:125px; }
+      .arc-tagline text { font-size:29px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .hero-bouquet, .arc-tagline, .hero-sparkle { animation:none !important; }
+      html { scroll-behavior:auto; }
+    }
+
+
+    .collection-manager { border-top:1px solid #f0e2db; margin-top:12px; padding-top:13px; }
+    .collection-manager h4 { margin:0 0 9px; color:var(--wine); font:600 16px "Playfair Display",serif; }
+    .collection-manager input[type="text"] { width:100%; border:1px solid #e7cfc4; border-radius:9px; padding:10px; margin-bottom:8px; font:12px "DM Sans",sans-serif; }
+    .collection-manager input[type="file"] { width:100%; font:11px "DM Sans",sans-serif; margin-bottom:9px; }
+    .collection-manager button { width:100%; border:0; border-radius:20px; padding:10px; cursor:pointer; background:var(--wine); color:white; font:700 11px "DM Sans",sans-serif; }
+    .manager-note { margin:8px 0 0 !important; font-size:10px !important; }
+    .flower-card { min-width:0; }
+    .flower-card .remove-added { position:absolute; top:9px; right:9px; bottom:auto; left:auto; border:0; border-radius:50%; width:26px; height:26px; padding:0; background:#650719; color:white; cursor:pointer; font:700 15px Arial; display:grid; place-items:center; }
+    .collection-panel.has-many { grid-template-columns: minmax(190px,1.05fr) repeat(auto-fit,minmax(170px,1fr)); }
+    @media(max-width:900px) { .collection-panel.has-many { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:560px) { .collection-panel.has-many { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+
+    /* PREMIUM WOW LANDING PAGE — countdown is the visual centre */
+    .hero-grid { max-width:1540px; padding:18px 3.2% 8px; }
+    .hero-card.hero-main {
+      min-height:720px;
+      grid-template-columns:minmax(0,1.08fr) minmax(390px,.92fr);
+      gap:0;
+      border:1px solid rgba(214,166,102,.55);
+      border-radius:30px;
+      background:
+        radial-gradient(ellipse at 77% 22%,rgba(255,255,255,.96) 0%,rgba(255,230,226,.55) 28%,transparent 53%),
+        radial-gradient(ellipse at 5% 100%,rgba(220,153,134,.18),transparent 44%),
+        linear-gradient(125deg,#fff9f3 0%,#f9e5df 54%,#f4d6d0 100%);
+      box-shadow:0 30px 80px rgba(93,8,24,.16), inset 0 1px 0 rgba(255,255,255,.95);
+    }
+    .hero-copy {
+      max-width:none;
+      padding:54px 5.4% 48px 6.2%;
+    }
+    .hero-copy h1 {
+      font-size:clamp(43px,4.1vw,67px);
+      line-height:1.06;
+      letter-spacing:-1.5px;
+      text-shadow:0 3px 0 rgba(255,255,255,.7);
+    }
+    .hero-copy .script-word {
+      display:block;
+      font-size:clamp(65px,6vw,94px);
+      line-height:.98;
+      margin:0 0 15px 18px;
+      color:#e83d68;
+      text-shadow:0 8px 22px rgba(232,61,104,.13);
+    }
+    .hero-copy > p {
+      max-width:610px;
+      font-size:clamp(15px,1.25vw,18px);
+      line-height:1.65;
+      margin:14px 0 23px;
+    }
+    .launch-date {
+      border:1px solid #d99b42;
+      background:rgba(255,250,245,.84);
+      box-shadow:0 8px 24px rgba(121,38,44,.08);
+    }
+    .main-countdown {
+      position:relative;
+      max-width:720px;
+      margin-top:26px;
+      padding:24px 22px 18px;
+      overflow:hidden;
+      border:1px solid rgba(255,218,151,.95);
+      border-radius:25px;
+      background:
+        radial-gradient(ellipse at 50% 0%,rgba(255,214,154,.20),transparent 58%),
+        linear-gradient(135deg,#520817 0%,#8f0922 48%,#5e0718 100%);
+      box-shadow:0 18px 42px rgba(88,5,24,.30), inset 0 1px 0 rgba(255,255,255,.22), 0 0 0 5px rgba(255,255,255,.34);
+    }
+    .main-countdown::before,
+    .main-countdown::after {
+      content:"✦";
+      position:absolute;
+      color:#ffdf9c;
+      opacity:.85;
+      font-size:19px;
+      text-shadow:0 0 14px #ffd88b;
+    }
+    .main-countdown::before { top:13px; left:17px; }
+    .main-countdown::after { top:13px; right:17px; }
+    .main-countdown .countdown-heading {
+      color:#ffe5b5;
+      font:700 12px "DM Sans",sans-serif;
+      letter-spacing:2.5px;
+      text-transform:uppercase;
+      margin:0 0 17px;
+      text-align:center;
+    }
+    .main-countdown .countdown {
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:12px;
+      margin:0;
+    }
+    .main-countdown .time-box {
+      min-width:0;
+      padding:17px 7px 14px;
+      border-radius:17px;
+      border:1px solid rgba(255,220,170,.88);
+      background:linear-gradient(160deg,#fffaf4 0%,#ffe9dc 100%);
+      box-shadow:0 8px 18px rgba(29,0,8,.22),inset 0 1px 0 white;
+      position:relative;
+    }
+    .main-countdown .time-box b {
+      display:block;
+      color:#830b25;
+      font:900 clamp(35px,4vw,57px) "Playfair Display",Georgia,serif;
+      line-height:1;
+      font-variant-numeric:tabular-nums;
+      text-shadow:0 2px 0 white;
+    }
+    .main-countdown .time-box span {
+      display:block;
+      margin-top:9px;
+      color:#9c4b4b;
+      font:700 10px "DM Sans",sans-serif;
+      letter-spacing:1.8px;
+      text-transform:uppercase;
+    }
+    .launch-offer-line {
+      margin:16px 0 0;
+      color:#fff0d7;
+      text-align:center;
+      font:500 13px "DM Sans",sans-serif;
+      letter-spacing:.2px;
+    }
+    .launch-offer-line span { color:#ffd78d; }
+    .hero-actions { margin-top:22px; }
+    .hero-actions .btn {
+      padding:16px 30px;
+      border-radius:40px;
+      box-shadow:0 10px 24px rgba(143,9,34,.23);
+      letter-spacing:.4px;
+    }
+
+    /* Static bouquet with a dimensional, gallery-style 3D treatment */
+    .hero-art {
+      min-height:690px;
+      height:100%;
+      padding:158px 20px 24px;
+      align-items:center;
+      justify-content:center;
+      perspective:1200px;
+      isolation:isolate;
+    }
+    .hero-art::before {
+      width:min(92%,590px);
+      bottom:4%;
+      aspect-ratio:1;
+      background:radial-gradient(circle,rgba(255,255,255,.98) 0%,rgba(255,219,223,.78) 46%,rgba(226,164,156,.20) 67%,transparent 75%);
+      filter:blur(1px);
+    }
+    .hero-art::after {
+      content:"";
+      position:absolute;
+      z-index:-1;
+      width:68%;
+      height:17%;
+      bottom:5%;
+      left:16%;
+      border-radius:50%;
+      background:rgba(92,12,34,.20);
+      filter:blur(27px);
+      transform:rotate(-5deg);
+    }
+    .hero-bouquet {
+      width:min(100%,610px);
+      max-height:570px;
+      height:100%;
+      object-fit:contain;
+      object-position:center bottom;
+      filter:drop-shadow(18px 24px 20px rgba(76,18,35,.25)) drop-shadow(-5px -3px 5px rgba(255,255,255,.48));
+      transform:translateZ(28px) rotateY(-5deg) rotateX(1deg);
+      animation:none !important;
+      transition:filter .35s ease;
+    }
+    .hero-bouquet:hover {
+      filter:drop-shadow(22px 30px 24px rgba(76,18,35,.30)) drop-shadow(-5px -3px 6px rgba(255,255,255,.55));
+    }
+
+    /* The words alone type along a curved arc */
+    .arc-tagline {
+      top:26px;
+      width:min(100%,620px);
+      height:190px;
+      overflow:visible;
+      animation:none !important;
+      filter:drop-shadow(0 4px 8px rgba(143,9,34,.12));
+    }
+    .arc-tagline text {
+      fill:#850b25;
+      font-family:"Great Vibes",cursive;
+      font-size:42px;
+      letter-spacing:.3px;
+    }
+    .arc-tagline textPath {
+      text-anchor:middle;
+    }
+    .hero-sparkle { display:none !important; }
+
+    @media(max-width:1050px) {
+      .hero-card.hero-main { grid-template-columns:minmax(0,1fr) minmax(330px,.85fr); }
+      .hero-copy { padding-left:5%; padding-right:3%; }
+      .hero-art { min-height:620px; }
+      .main-countdown .countdown { gap:8px; }
+    }
+    @media(max-width:760px) {
+      .hero-grid { padding:12px 12px 5px; }
+      .hero-card.hero-main { display:flex; flex-direction:column; min-height:0; }
+      .hero-copy { width:100%; padding:34px 22px 12px; }
+      .hero-copy h1 { font-size:clamp(38px,9vw,52px); }
+      .hero-copy .script-word { font-size:clamp(62px,14vw,78px); }
+      .main-countdown { max-width:none; padding:22px 12px 16px; }
+      .main-countdown .countdown { gap:7px; }
+      .main-countdown .time-box { padding:14px 3px 12px; border-radius:13px; }
+      .main-countdown .time-box b { font-size:clamp(27px,7vw,39px); font-weight:900; }
+      .main-countdown .time-box span { font-size:8px; letter-spacing:1px; }
+      .launch-offer-line { font-size:11px; line-height:1.5; }
+      .hero-art { width:100%; min-height:470px; height:470px; padding:135px 12px 12px; }
+      .hero-bouquet { width:min(100%,450px); max-height:330px; transform:translateZ(20px); }
+      .arc-tagline { top:4px; width:min(100%,470px); height:150px; }
+      .arc-tagline text { font-size:34px; }
+    }
+    @media(max-width:390px) {
+      .main-countdown .time-box b { font-size:25px; font-weight:900; }
+      .main-countdown .time-box span { font-size:7px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .hero-bouquet { animation:none !important; }
+    }
+
+
+    /* REAL GARDEN HERO + VISIBLE TAGLINE + 3D BOUQUET MOTION */
+    .hero-grid { max-width:1600px; padding:18px 3.2% 12px; }
+    .hero-card.hero-main {
+      min-height:760px;
+      grid-template-columns:minmax(0,1.03fr) minmax(400px,.97fr);
+      position:relative;
+      isolation:isolate;
+      overflow:hidden;
+      background:
+        linear-gradient(90deg,rgba(255,250,241,.94) 0%,rgba(255,250,241,.86) 42%,rgba(255,250,241,.12) 100%),
+        url("assets/garden-background.png") center/cover no-repeat;
+      border:1px solid rgba(232,198,143,.75);
+      box-shadow:0 26px 75px rgba(37,75,39,.20);
+    }
+    .hero-card.hero-main::before {
+      content:"";
+      position:absolute; inset:0; z-index:-1;
+      background:radial-gradient(ellipse at 78% 48%,rgba(255,255,255,.12),transparent 48%),
+                 linear-gradient(0deg,rgba(24,66,30,.12),transparent 38%);
+      pointer-events:none;
+    }
+    .hero-copy { padding:58px 5.5% 48px 6.2%; }
+    .hero-copy h1 { color:#641326; text-shadow:0 2px 12px rgba(255,255,255,.5); }
+    .hero-copy > p { color:#54232a; text-shadow:0 1px 5px rgba(255,255,255,.7); }
+    .hero-art {
+      min-height:720px; height:100%; padding:0 12px 16px;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      perspective:1400px; position:relative; isolation:isolate;
+    }
+    .hero-art::before {
+      content:""; position:absolute; z-index:-1;
+      width:82%; height:72%; top:18%; left:9%;
+      border-radius:50%;
+      background:radial-gradient(ellipse,rgba(255,255,255,.74),rgba(255,244,214,.28) 48%,transparent 72%);
+      filter:blur(12px);
+    }
+    .hero-art::after { display:none; }
+    .hero-tagline {
+      position:relative; z-index:5; width:100%; text-align:center;
+      margin:34px auto 0; padding:14px 10px 4px;
+      color:#6d1429;
+      text-shadow:0 2px 10px rgba(255,255,255,.85);
+      animation:taglineGlow 4.5s ease-in-out infinite;
+    }
+    .tagline-kicker {
+      display:block; margin-bottom:5px;
+      font:700 11px "DM Sans",sans-serif; letter-spacing:3px;
+      text-transform:uppercase; color:#536f35;
+    }
+    .hero-tagline strong {
+      display:block; font:600 clamp(25px,3vw,39px)/1.2 "Playfair Display",Georgia,serif;
+      letter-spacing:.2px; color:#78152b;
+    }
+    .tagline-rule { display:block; margin-top:7px; color:#bd8b3f; font-size:17px; }
+    .bouquet-stage {
+      width:100%; flex:1; min-height:0; position:relative;
+      display:flex; align-items:center; justify-content:center;
+      transform-style:preserve-3d; perspective:1400px;
+    }
+    .hero-bouquet {
+      display:block; position:relative; z-index:2;
+      width:min(100%,650px); max-height:610px; height:auto;
+      object-fit:contain; object-position:center;
+      filter:drop-shadow(0 30px 24px rgba(24,49,26,.34))
+             drop-shadow(0 0 22px rgba(255,255,255,.62));
+      transform-origin:50% 82%;
+      animation:bouquetMagic 6.8s ease-in-out infinite;
+      will-change:transform,filter;
+    }
+    .hero-bouquet:hover { animation-duration:2.8s; }
+    .magic-spark {
+      position:absolute; z-index:3; color:#fff6b9;
+      font-size:clamp(20px,2.2vw,32px);
+      text-shadow:0 0 8px #fff,0 0 20px #f5c65c,0 0 35px #f3d58c;
+      animation:magicTwinkle 2.6s ease-in-out infinite;
+      pointer-events:none;
+    }
+    .spark-a { top:21%; left:13%; }
+    .spark-b { top:37%; right:12%; animation-delay:.7s; }
+    .spark-c { bottom:23%; left:19%; animation-delay:1.3s; }
+    .spark-d { bottom:31%; right:18%; animation-delay:1.9s; }
+    @keyframes bouquetMagic {
+      0%,30%,100% { transform:translate3d(0,0,24px) rotateY(-5deg) rotateZ(0deg) scale(1); }
+      34% { transform:translate3d(-3px,-2px,32px) rotateY(-7deg) rotateZ(-2.2deg) scale(1.012); }
+      36% { transform:translate3d(4px,1px,36px) rotateY(-2deg) rotateZ(2.4deg) scale(1.018); }
+      38% { transform:translate3d(-3px,0,30px) rotateY(-6deg) rotateZ(-1.5deg) scale(1.01); }
+      41%,65% { transform:translate3d(0,-10px,26px) rotateY(-4deg) rotateZ(.4deg) scale(1.01); }
+      70% { transform:translate3d(0,0,24px) rotateY(-5deg) rotateZ(0deg) scale(1); }
+    }
+    @keyframes magicTwinkle {
+      0%,100% { opacity:.28; transform:scale(.65) rotate(0deg); }
+      45% { opacity:1; transform:scale(1.35) rotate(45deg); }
+      60% { opacity:.55; transform:scale(.9) rotate(70deg); }
+    }
+    @keyframes taglineGlow {
+      0%,100% { filter:drop-shadow(0 0 0 rgba(255,240,180,0)); }
+      50% { filter:drop-shadow(0 0 12px rgba(255,238,177,.9)); }
+    }
+    @media(max-width:1050px) {
+      .hero-card.hero-main { grid-template-columns:minmax(0,1fr) minmax(340px,.9fr); }
+      .hero-art { min-height:650px; }
+      .hero-bouquet { max-height:520px; }
+    }
+    @media(max-width:760px) {
+      .hero-card.hero-main { display:flex; flex-direction:column; min-height:0; }
+      .hero-copy { padding:32px 22px 8px; }
+      .hero-art { min-height:530px; height:530px; padding:0 10px 14px; }
+      .hero-tagline { margin-top:10px; padding-top:12px; }
+      .hero-tagline strong { font-size:clamp(24px,6.5vw,32px); }
+      .hero-bouquet { width:min(100%,480px); max-height:410px; }
+      .magic-spark { font-size:23px; }
+      .spark-a { top:24%; left:8%; } .spark-b { top:40%; right:8%; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .hero-bouquet,.magic-spark,.hero-tagline { animation:none !important; }
+    }
+
+  
+
+/* FINAL FIX: keep motion enabled on desktop and mobile; respect reduced-motion only when requested */
+.hero-card.hero-main { background-image: linear-gradient(90deg,rgba(255,250,241,.78) 0%,rgba(255,250,241,.54) 40%,rgba(255,250,241,.04) 100%),url("assets/garden-background.png") !important; background-size:cover !important; background-position:center !important; }
+.hero-art { overflow:visible; perspective:1600px !important; }
+.bouquet-stage { perspective:1600px !important; transform-style:preserve-3d !important; overflow:visible; }
+.hero-bouquet { opacity:1 !important; visibility:visible !important; animation:salzBouquetCenteredMotion 7.2s cubic-bezier(.45,.05,.55,.95) infinite !important; transform-style:preserve-3d; backface-visibility:visible; will-change:transform,filter; filter:drop-shadow(0 34px 24px rgba(20,45,24,.38)) drop-shadow(0 0 25px rgba(255,255,255,.72)) !important; }
+@keyframes salzBouquetMotion {
+  0%,100% { transform:translate3d(0,0,38px) rotateY(-7deg) rotateX(2deg) rotateZ(0deg) scale(1); }
+  12% { transform:translate3d(0,-13px,65px) rotateY(5deg) rotateX(-2deg) rotateZ(1deg) scale(1.025); }
+  24% { transform:translate3d(0,-5px,48px) rotateY(9deg) rotateX(1deg) rotateZ(-1deg) scale(1.01); }
+  31% { transform:translate3d(-5px,-5px,55px) rotateY(-8deg) rotateZ(-2.8deg) scale(1.02); }
+  33% { transform:translate3d(6px,2px,65px) rotateY(8deg) rotateZ(3deg) scale(1.035); }
+  35% { transform:translate3d(-4px,-1px,58px) rotateY(-6deg) rotateZ(-2deg) scale(1.02); }
+  38% { transform:translate3d(3px,0,54px) rotateY(4deg) rotateZ(1.5deg) scale(1.015); }
+  48% { transform:translate3d(0,-18px,68px) rotateY(-4deg) rotateX(2deg) rotateZ(0deg) scale(1.035); }
+  70% { transform:translate3d(0,-8px,50px) rotateY(6deg) rotateX(-1deg) rotateZ(.7deg) scale(1.015); }
+}
+.magic-spark { display:block !important; animation:salzSparkle 2.4s ease-in-out infinite !important; }
+@keyframes salzSparkle { 0%,100% {opacity:.2;transform:translateY(8px) scale(.55) rotate(0)} 50% {opacity:1;transform:translateY(-12px) scale(1.45) rotate(55deg)} }
+.hero-tagline { animation:salzTaglineGlow 4s ease-in-out infinite !important; }
+@keyframes salzTaglineGlow { 0%,100% {filter:drop-shadow(0 0 0 rgba(255,240,180,0))} 50% {filter:drop-shadow(0 0 16px rgba(255,235,150,.95))} }
+.launch-live { color:#fff; font-size:clamp(22px,4vw,38px); font-weight:800; text-align:center; padding:20px 4px; }
+@media(max-width:760px) {
+ .hero-card.hero-main { background-image:linear-gradient(180deg,rgba(255,250,241,.72),rgba(255,250,241,.18)),url("assets/garden-background.png") !important; }
+ .hero-art { min-height:540px !important; height:540px !important; padding:0 12px 20px !important; }
+ .hero-bouquet { width:min(100%,500px) !important; max-height:420px !important; animation:salzBouquetCenteredMotion 7.2s ease-in-out infinite !important; }
+ .magic-spark { display:block !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .hero-bouquet,.magic-spark,.hero-tagline { animation:none !important; }
+}
+
+
+
+/* MAGICAL SHAKE REVEAL: petals lift off the bouquet and tagline blooms on the shake */
+.hero-art { position:relative !important; }
+.hero-art > .hero-tagline {
+  position:absolute !important; top:2.5% !important; left:50% !important;
+  width:min(94%,680px) !important; margin:0 !important; padding:12px 18px !important;
+  transform:translate(-50%,18px) scale(.88); opacity:0; z-index:12 !important;
+  pointer-events:none; border-radius:22px;
+  background:linear-gradient(90deg,rgba(255,250,238,0),rgba(255,250,238,.78) 18%,rgba(255,250,238,.78) 82%,rgba(255,250,238,0));
+  animation:taglineShakeReveal 7.2s ease-in-out infinite !important;
+}
+.hero-tagline .tagline-kicker { text-shadow:0 1px 5px #fff; }
+.hero-tagline strong { text-shadow:0 2px 12px rgba(255,255,255,.98),0 0 20px rgba(255,221,142,.85); }
+.hero-tagline strong .tag-char {
+  display:inline-block; opacity:0; transform:translateY(22px) rotate(-9deg) scale(.72);
+  animation:taglineCharBloom 7.2s ease-in-out infinite;
+  animation-delay:calc(var(--char-index)*.035s);
+}
+@keyframes taglineShakeReveal {
+  0%,27% { opacity:0; transform:translate(-50%,22px) scale(.84); filter:blur(5px); }
+  31% { opacity:.35; transform:translate(-50%,7px) scale(.96); filter:blur(1px); }
+  39%,73% { opacity:1; transform:translate(-50%,0) scale(1); filter:blur(0); }
+  82%,100% { opacity:0; transform:translate(-50%,-17px) scale(1.04); filter:blur(4px); }
+}
+@keyframes taglineCharBloom {
+  0%,29% { opacity:0; transform:translateY(22px) rotate(-9deg) scale(.72); }
+  36%,75% { opacity:1; transform:translateY(0) rotate(0) scale(1); }
+  84%,100% { opacity:0; transform:translateY(-12px) rotate(5deg) scale(1.08); }
+}
+.petal-shower { position:absolute; inset:4% 0 0; z-index:8; pointer-events:none; overflow:visible; }
+.flying-petal {
+  position:absolute; left:var(--start-x); top:var(--start-y); width:var(--petal-w); height:var(--petal-h);
+  opacity:0; border-radius:80% 12% 75% 18%;
+  background:linear-gradient(145deg,#fff7fb 0%,var(--petal-color) 48%,#d94e83 100%);
+  box-shadow:0 2px 8px rgba(126,28,66,.16),inset 1px 1px 3px rgba(255,255,255,.8);
+  transform:translate3d(0,0,0) rotate(0deg);
+  animation:petalDrift 7.2s cubic-bezier(.2,.65,.25,1) infinite;
+  animation-delay:var(--petal-delay); will-change:transform,opacity;
+}
+@keyframes petalDrift {
+  0%,27% { opacity:0; transform:translate3d(0,0,0) rotate(0deg) scale(.35); }
+  32% { opacity:.95; }
+  48% { opacity:.92; transform:translate3d(var(--drift-x),var(--drift-y),90px) rotate(var(--spin)) scale(1); }
+  68% { opacity:.8; transform:translate3d(calc(var(--drift-x)*1.45),calc(var(--drift-y) + 80px),40px) rotate(calc(var(--spin)*1.6)) scale(.82); }
+  82%,100% { opacity:0; transform:translate3d(calc(var(--drift-x)*1.8),calc(var(--drift-y) + 180px),0) rotate(calc(var(--spin)*2)) scale(.55); }
+}
+/* A few petals travel across the front; others spiral around the bouquet edges. */
+@media(max-width:760px) {
+ .hero-art > .hero-tagline { top:0 !important; width:96% !important; padding:8px 6px !important; }
+ .hero-tagline strong { font-size:clamp(21px,5.8vw,30px) !important; }
+ .flying-petal { width:calc(var(--petal-w)*.82); height:calc(var(--petal-h)*.82); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .hero-art > .hero-tagline,.hero-tagline strong .tag-char,.flying-petal { animation:none !important; }
+ .hero-art > .hero-tagline { opacity:1; transform:translateX(-50%); }
+}
+
+
+/* LAUNCH DAY EXPERIENCE: glittering launch marker, bloom-shaped countdown, gated shop link */
+.hero-copy { padding-bottom:34px !important; }
+.hero-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.shop-now-btn { background:linear-gradient(135deg,#c99a4b,#8f0922 70%); border:1px solid rgba(255,239,190,.9); box-shadow:0 9px 24px rgba(100,13,35,.25),0 0 18px rgba(255,220,135,.25); }
+.shop-now-btn.is-locked { opacity:.62; filter:saturate(.72); cursor:not-allowed; pointer-events:none; box-shadow:none; }
+.shop-now-btn.is-live { opacity:1; filter:none; pointer-events:auto; cursor:pointer; animation:shopPulse 1.8s ease-in-out infinite; }
+@keyframes shopPulse { 0%,100%{box-shadow:0 8px 22px rgba(100,13,35,.25),0 0 0 0 rgba(255,218,130,.2)} 50%{box-shadow:0 10px 28px rgba(100,13,35,.35),0 0 0 7px rgba(255,218,130,.22)} }
+/* The launch label glitters above the bouquet instead of sitting in the left copy. */
+.launch-glitter { position:absolute; z-index:15; top:2%; left:50%; transform:translateX(-50%); width:max-content; max-width:94%; display:flex; align-items:center; justify-content:center; gap:9px; flex-wrap:wrap; padding:9px 18px; border:1px solid rgba(255,222,153,.95); border-radius:999px; color:#6b1429; text-align:center; background:linear-gradient(110deg,rgba(255,250,235,.92),rgba(255,232,187,.84),rgba(255,250,235,.92)); box-shadow:0 5px 20px rgba(100,43,21,.14),0 0 18px rgba(255,218,125,.48); animation:launchGlitter 2.2s ease-in-out infinite; }
+.launch-glitter-label { font:800 9px "DM Sans",sans-serif; letter-spacing:2px; }
+.launch-glitter strong { font:700 15px "Playfair Display",serif; white-space:nowrap; }
+.glitter-star { color:#c58a2e; font-size:17px; text-shadow:0 0 8px #fff,0 0 13px #f3bd55; animation:starBlink 1.1s ease-in-out infinite alternate; }
+@keyframes launchGlitter { 0%,100%{filter:brightness(1);box-shadow:0 5px 20px rgba(100,43,21,.14),0 0 12px rgba(255,218,125,.3)} 50%{filter:brightness(1.16);box-shadow:0 5px 24px rgba(100,43,21,.18),0 0 25px rgba(255,218,125,.85)} }
+@keyframes starBlink { from{opacity:.55;transform:scale(.8) rotate(0)} to{opacity:1;transform:scale(1.25) rotate(35deg)} }
+/* Bloom counter sits over the bouquet's flower area; petal-shaped radial silhouette. */
+.bloom-countdown { position:absolute; z-index:11; left:50%; top:47%; transform:translate(-50%,-50%); width:min(86%,480px); padding:18px 17px 13px; border:1px solid rgba(255,240,202,.96); border-radius:34px 34px 46px 46px; text-align:center; color:#fff8e9; background:radial-gradient(ellipse at 50% 0%,rgba(255,224,164,.28),transparent 48%),linear-gradient(145deg,rgba(80,8,28,.88),rgba(129,13,44,.86) 55%,rgba(78,8,29,.90)); box-shadow:0 12px 34px rgba(54,9,27,.28),0 0 0 5px rgba(255,248,226,.28),0 0 25px rgba(255,224,157,.42); backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px); animation:bloomAppear 1.2s ease-out both; }
+.bloom-countdown::before,.bloom-countdown::after { content:"✿"; position:absolute; color:#ffd990; font-size:26px; text-shadow:0 0 12px #ffd47b; }
+.bloom-countdown::before { top:-16px; left:17px; transform:rotate(-18deg); }
+.bloom-countdown::after { top:-16px; right:17px; transform:rotate(18deg); }
+@keyframes bloomAppear { from{opacity:0;transform:translate(-50%,-43%) scale(.72);filter:blur(5px)} to{opacity:1;transform:translate(-50%,-50%) scale(1);filter:blur(0)} }
+.bloom-countdown-title { color:#ffe8b8; font:800 11px "DM Sans",sans-serif; letter-spacing:1.6px; text-transform:uppercase; margin-bottom:12px; text-shadow:0 0 10px rgba(255,222,151,.5); }
+.bloom-countdown-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.bloom-time { min-width:0; padding:10px 4px 8px; border-radius:48% 48% 18px 18px; border:1px solid rgba(255,224,178,.92); background:linear-gradient(160deg,#fffaf1,#ffe4dc); box-shadow:inset 0 2px 5px #fff,0 5px 12px rgba(30,0,12,.22); color:#850b25; }
+.bloom-time b { display:block; font:800 clamp(23px,2.6vw,37px)/1 "Playfair Display",serif; font-variant-numeric:tabular-nums; }
+.bloom-time span { display:block; margin-top:5px; color:#9b4a4e; font:800 8px "DM Sans",sans-serif; letter-spacing:1.2px; text-transform:uppercase; }
+.bloom-countdown-foot { margin-top:10px; color:#ffe8c2; font:italic 12px "Playfair Display",serif; }
+.bloom-live { padding:10px 4px; font:800 clamp(20px,3vw,32px) "Playfair Display",serif; color:#ffe8b8; text-shadow:0 0 16px #ffd77b; }
+@media(max-width:760px) {
+ .launch-glitter { top:1%; gap:6px; padding:7px 11px; }
+ .launch-glitter-label { font-size:8px; letter-spacing:1.3px; }
+ .launch-glitter strong { font-size:12px; }
+ .bloom-countdown { top:48%; width:min(91%,430px); padding:14px 10px 11px; border-radius:26px 26px 36px 36px; }
+ .bloom-countdown-title { font-size:9px; letter-spacing:1px; margin-bottom:9px; }
+ .bloom-countdown-grid { gap:5px; }
+ .bloom-time { padding:9px 2px 7px; }
+ .bloom-time b { font-size:clamp(21px,6vw,30px); }
+ .bloom-time span { font-size:7px; letter-spacing:.7px; }
+ .bloom-countdown-foot { font-size:10px; }
+ .hero-actions .btn { padding:13px 17px; font-size:11px; }
+}
+@media(max-width:390px) { .bloom-countdown { width:94%; } .bloom-time b {font-size:20px;} }
+
+
+
+/* FINAL LAYOUT CORRECTION — launch date, tagline and countdown have separate positions */
+.hero-art { position:relative !important; min-height:760px !important; }
+.bouquet-stage { position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; min-height:760px !important; display:block !important; z-index:2 !important; }
+.hero-bouquet { position:absolute !important; z-index:2 !important; left:50% !important; bottom:0 !important; transform-origin:50% 82% !important; width:min(100%,650px) !important; max-height:690px !important; height:96% !important; object-fit:contain !important; object-position:center bottom !important; }
+/* Launch announcement sits at the top of the bouquet area, never underneath the tagline. */
+.launch-glitter { z-index:35 !important; top:14px !important; left:50% !important; transform:translateX(-50%) !important; width:max-content !important; max-width:94% !important; background:rgba(255,249,229,.94) !important; }
+/* Tagline has NO banner, box, pill, panel or background. It appears on the bouquet shake. */
+.hero-art > .hero-tagline { position:absolute !important; z-index:40 !important; top:88px !important; left:50% !important; width:96% !important; max-width:680px !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:0 !important; background:none !important; box-shadow:none !important; text-align:center !important; pointer-events:none !important; }
+.hero-tagline .tagline-kicker { color:#526d34 !important; text-shadow:0 1px 4px rgba(255,255,255,.9) !important; }
+.hero-tagline strong { color:#78152b !important; text-shadow:0 2px 8px rgba(255,255,255,.92),0 0 15px rgba(255,232,166,.72) !important; }
+.hero-tagline .tagline-rule { color:#bd8b3f !important; text-shadow:0 0 8px #fff !important; }
+
+@keyframes salzBouquetCenteredMotion {
+  0%,100% { transform:translateX(-50%) translate3d(0,0,38px) rotateY(-7deg) rotateX(2deg) rotateZ(0deg) scale(1); }
+  12% { transform:translateX(-50%) translate3d(0,-13px,65px) rotateY(5deg) rotateX(-2deg) rotateZ(1deg) scale(1.025); }
+  24% { transform:translateX(-50%) translate3d(0,-5px,48px) rotateY(9deg) rotateX(1deg) rotateZ(-1deg) scale(1.01); }
+  31% { transform:translateX(-50%) translate3d(-5px,-5px,55px) rotateY(-8deg) rotateZ(-2.8deg) scale(1.02); }
+  33% { transform:translateX(-50%) translate3d(6px,2px,65px) rotateY(8deg) rotateZ(3deg) scale(1.035); }
+  35% { transform:translateX(-50%) translate3d(-4px,-1px,58px) rotateY(-6deg) rotateZ(-2deg) scale(1.02); }
+  38% { transform:translateX(-50%) translate3d(3px,0,54px) rotateY(4deg) rotateZ(1.5deg) scale(1.015); }
+  48% { transform:translateX(-50%) translate3d(0,-18px,68px) rotateY(-4deg) rotateX(2deg) rotateZ(0deg) scale(1.035); }
+  70% { transform:translateX(-50%) translate3d(0,-8px,50px) rotateY(6deg) rotateX(-1deg) rotateZ(.7deg) scale(1.015); }
+}
+
+/* Countdown blooms over the middle of the bouquet, above the flower image. */
+.bloom-countdown { display:block !important; visibility:visible !important; opacity:1; position:absolute !important; z-index:32 !important; left:50% !important; top:56% !important; transform:translate(-50%,-50%) !important; width:min(76%,390px) !important; max-width:390px !important; padding:15px 14px 12px !important; background:rgba(92,10,37,.78) !important; border:1px solid rgba(255,235,190,.98) !important; border-radius:42% 42% 30px 30px / 22% 22% 30px 30px !important; box-shadow:0 0 0 5px rgba(255,245,218,.24),0 8px 28px rgba(54,9,27,.28),0 0 28px rgba(255,224,157,.48) !important; backdrop-filter:blur(3px) !important; -webkit-backdrop-filter:blur(3px) !important; }
+.bloom-countdown-title { font-size:10px !important; margin-bottom:8px !important; }
+.bloom-countdown-grid { display:grid !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:6px !important; }
+.bloom-time { background:rgba(255,248,238,.96) !important; padding:9px 3px 7px !important; }
+.bloom-time b { font-size:clamp(22px,2.4vw,32px) !important; }
+.bloom-countdown-foot { font-size:11px !important; }
+.petal-shower { z-index:25 !important; pointer-events:none !important; }
+.magic-spark { z-index:26 !important; }
+@media(max-width:760px) {
+ .hero-art { min-height:650px !important; height:650px !important; padding:0 !important; }
+ .bouquet-stage { min-height:650px !important; height:650px !important; }
+ .hero-bouquet { width:100% !important; height:88% !important; max-height:560px !important; bottom:0 !important; }
+ .launch-glitter { top:10px !important; max-width:96% !important; padding:7px 10px !important; }
+ .launch-glitter-label { font-size:7px !important; letter-spacing:1px !important; }
+ .launch-glitter strong { font-size:11px !important; }
+ .hero-art > .hero-tagline { top:72px !important; width:98% !important; }
+ .hero-tagline .tagline-kicker { font-size:8px !important; letter-spacing:1.5px !important; }
+ .hero-tagline strong { font-size:clamp(20px,5.8vw,29px) !important; line-height:1.15 !important; }
+ .hero-tagline .tagline-rule { font-size:13px !important; margin-top:3px !important; }
+ .bloom-countdown { top:54% !important; width:min(82%,330px) !important; padding:11px 8px 9px !important; }
+ .bloom-countdown-title { font-size:8px !important; margin-bottom:6px !important; }
+ .bloom-countdown-grid { gap:4px !important; }
+ .bloom-time { padding:7px 2px 6px !important; }
+ .bloom-time b { font-size:clamp(18px,5vw,25px) !important; }
+ .bloom-time span { font-size:6px !important; }
+ .bloom-countdown-foot { font-size:9px !important; margin-top:6px !important; }
+}
+@media(max-width:390px) {
+ .hero-art,.bouquet-stage { min-height:600px !important; height:600px !important; }
+ .bloom-countdown { width:86% !important; }
+}
+
+
+
+/* SALZ BOUQUET — FINAL VISIBILITY / COUNTDOWN LAYER */
+.hero-card.hero-main{overflow:hidden!important;isolation:isolate!important;}
+.hero-art{position:relative!important;display:block!important;min-height:760px!important;height:100%!important;padding:0!important;overflow:visible!important;isolation:isolate!important;}
+.bouquet-stage{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:760px!important;display:block!important;overflow:visible!important;isolation:isolate!important;z-index:2!important;}
+.hero-bouquet{position:absolute!important;left:50%!important;bottom:0!important;z-index:3!important;width:min(100%,660px)!important;height:94%!important;max-height:700px!important;object-fit:contain!important;object-position:center bottom!important;opacity:1!important;visibility:visible!important;animation:salzBouquetCenteredMotion 7.2s ease-in-out infinite!important;}
+/* The launch date gets its own clear row at the top of the bouquet column. */
+.launch-glitter{position:absolute!important;top:12px!important;left:50%!important;right:auto!important;z-index:60!important;transform:translateX(-50%)!important;width:max-content!important;max-width:94%!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;padding:10px 18px!important;white-space:normal!important;background:rgba(255,249,229,.97)!important;border:1px solid #e5bd72!important;border-radius:999px!important;box-shadow:0 0 0 3px rgba(255,255,255,.4),0 5px 22px rgba(92,35,28,.18),0 0 22px rgba(255,213,115,.8)!important;}
+.launch-glitter-label{font-size:9px!important;letter-spacing:1.6px!important;color:#6b1429!important;}
+.launch-glitter strong{font-size:15px!important;color:#6b1429!important;}
+/* Tagline is plain text only: no pill, no banner, no backdrop, and clear space below the launch date. */
+.hero-art>.hero-tagline{position:absolute!important;top:82px!important;left:50%!important;right:auto!important;z-index:55!important;width:96%!important;max-width:680px!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important;text-align:center!important;transform:translateX(-50%)!important;opacity:1!important;pointer-events:none!important;}
+.hero-tagline .tagline-kicker{display:block!important;margin:0 0 5px!important;color:#42612d!important;font-size:10px!important;letter-spacing:2.2px!important;text-shadow:0 1px 3px rgba(255,255,255,.96)!important;}
+.hero-tagline strong{display:block!important;color:#74152b!important;font-size:clamp(24px,2.7vw,39px)!important;line-height:1.15!important;text-shadow:0 1px 3px rgba(255,255,255,.98),0 0 8px rgba(255,255,255,.7)!important;}
+.hero-tagline .tagline-rule{display:block!important;color:#b78335!important;margin-top:4px!important;}
+/* Countdown is deliberately placed over the central flower heads, above the bouquet image. */
+.bloom-countdown{display:block!important;visibility:visible!important;opacity:1!important;position:absolute!important;left:50%!important;top:56%!important;right:auto!important;bottom:auto!important;z-index:45!important;transform:translate(-50%,-50%)!important;width:min(72%,360px)!important;max-width:360px!important;min-height:0!important;margin:0!important;padding:13px 13px 10px!important;overflow:visible!important;text-align:center!important;color:#fff8e9!important;background:rgba(93,8,36,.88)!important;border:1px solid rgba(255,231,178,.98)!important;border-radius:34px 34px 42px 42px!important;box-shadow:0 0 0 4px rgba(255,249,229,.32),0 8px 26px rgba(50,5,22,.32),0 0 24px rgba(255,221,146,.6)!important;backdrop-filter:blur(3px)!important;-webkit-backdrop-filter:blur(3px)!important;}
+.bloom-countdown-title{display:block!important;color:#ffe9bc!important;font-size:10px!important;letter-spacing:1.3px!important;margin:0 0 8px!important;}
+.bloom-countdown-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;}
+.bloom-time{display:block!important;min-width:0!important;padding:8px 3px 7px!important;border-radius:15px!important;background:rgba(255,248,238,.98)!important;border:1px solid rgba(255,224,178,.95)!important;box-shadow:inset 0 1px 3px #fff,0 3px 9px rgba(30,0,12,.16)!important;color:#850b25!important;}
+.bloom-time b{display:block!important;color:#850b25!important;font-size:clamp(21px,2.2vw,30px)!important;line-height:1!important;font-variant-numeric:tabular-nums!important;}
+.bloom-time span{display:block!important;margin-top:4px!important;color:#8d4249!important;font-size:7px!important;letter-spacing:.8px!important;}
+.bloom-countdown-foot{display:block!important;color:#ffe8c2!important;font-size:10px!important;margin-top:7px!important;}
+.petal-shower{position:absolute!important;inset:0!important;z-index:30!important;pointer-events:none!important;overflow:visible!important;}
+.magic-spark{z-index:32!important;}
+@media(max-width:1050px){.hero-art{min-height:700px!important}.bouquet-stage{min-height:700px!important}.hero-bouquet{height:90%!important}}
+@media(max-width:760px){
+ .hero-art{width:100%!important;min-height:620px!important;height:620px!important;padding:0!important;}
+ .bouquet-stage{min-height:620px!important;height:620px!important;}
+ .hero-bouquet{width:100%!important;height:82%!important;max-height:550px!important;bottom:0!important;}
+ .launch-glitter{top:8px!important;max-width:96%!important;gap:5px!important;padding:8px 10px!important;}
+ .launch-glitter-label{font-size:7px!important;letter-spacing:1px!important;}
+ .launch-glitter strong{font-size:11px!important;}
+ .hero-art>.hero-tagline{top:68px!important;width:98%!important;}
+ .hero-tagline .tagline-kicker{font-size:8px!important;letter-spacing:1.2px!important;}
+ .hero-tagline strong{font-size:clamp(20px,5.5vw,28px)!important;line-height:1.15!important;}
+ .hero-tagline .tagline-rule{font-size:12px!important;}
+ .bloom-countdown{top:53%!important;width:min(82%,330px)!important;padding:10px 8px 8px!important;}
+ .bloom-countdown-title{font-size:8px!important;letter-spacing:.8px!important;margin-bottom:6px!important;}
+ .bloom-countdown-grid{gap:4px!important;}
+ .bloom-time{padding:7px 2px 6px!important;}
+ .bloom-time b{font-size:clamp(18px,5vw,24px)!important;}
+ .bloom-time span{font-size:6px!important;letter-spacing:.4px!important;}
+ .bloom-countdown-foot{font-size:8px!important;margin-top:5px!important;}
+}
+@media(prefers-reduced-motion:reduce){.hero-bouquet,.magic-spark,.flying-petal{animation:none!important}}
+
+
+/* ==========================================================
+   SALZ BOUQUET — PREMIUM GARDEN LAYOUT (FINAL OVERRIDES)
+   Countdown is in the left column; tagline is always visible.
+   ========================================================== */
+:root{
+  --wine:#78142b; --wine-dark:#4f0c1d; --rose:#e84b75;
+  --cream:#fff8ef; --gold:#d9ae65; --leaf:#45683c;
+}
+body{background:#f8eee5}
+.site-shell{background:linear-gradient(180deg,#f7efe5 0%,#fff8ef 100%)}
+
+/* Premium hanging garden navigation */
+.topbar{
+  position:relative; z-index:30; max-width:1600px;
+  min-height:104px; padding:17px clamp(18px,4vw,64px) 24px;
+  gap:26px; align-items:center;
+  background:linear-gradient(180deg,rgba(255,250,241,.88),rgba(255,250,241,.42));
+  border-bottom:1px solid rgba(190,151,93,.22);
+}
+.topbar::before{
+  content:""; position:absolute; left:5%; right:5%; bottom:10px;
+  height:1px; background:linear-gradient(90deg,transparent,rgba(177,139,77,.65),transparent);
+}
+.topbar::after{
+  content:"✿"; position:absolute; left:50%; bottom:-2px; transform:translateX(-50%);
+  color:#c69a54; font-size:17px; text-shadow:0 0 12px #fff2c7;
+}
+.nav{gap:clamp(10px,2vw,26px); position:relative; z-index:2; align-self:center}
+.nav a{
+  position:relative; min-width:84px; text-align:center;
+  padding:13px 17px 15px; border-radius:0 0 24px 24px;
+  color:#5d392d; font:700 13px "DM Sans",sans-serif; letter-spacing:.45px;
+  background:linear-gradient(180deg,rgba(255,255,255,.78),rgba(255,246,229,.74));
+  border:1px solid rgba(203,164,103,.55); border-top:0;
+  box-shadow:0 8px 16px rgba(68,65,32,.08);
+  transform-origin:top center; transition:transform .25s,box-shadow .25s,color .25s;
+}
+.nav a::before{
+  content:""; position:absolute; top:-14px; left:50%; width:1px; height:14px;
+  background:linear-gradient(#b28a4c,#e7d4a7); transform:translateX(-50%);
+}
+.nav a::after{
+  content:"✿"; position:absolute; top:-21px; left:50%; transform:translateX(-50%);
+  color:#bd9654; font-size:12px; text-shadow:0 0 8px #fff;
+}
+.nav a:hover,.nav a.active{
+  color:#fff9ef; background:linear-gradient(145deg,#7c1730,#a33a4d);
+  border-color:rgba(255,225,174,.85); transform:translateY(4px) rotate(-1deg);
+  box-shadow:0 12px 22px rgba(82,24,35,.18),0 0 14px rgba(255,222,161,.4);
+}
+.brand{position:relative; z-index:2}
+.brand img{border:3px solid #f5e2bd; box-shadow:0 8px 24px rgba(63,48,27,.18)}
+.brand-name{color:#78142b}
+.brand-tag{color:#536d3f}
+
+/* Spacious, premium two-column garden hero */
+.hero-grid{max-width:1660px;padding:12px clamp(14px,2.4vw,38px) 28px}
+.hero-card.hero-main{
+  min-height:760px; grid-template-columns:minmax(0,1.04fr) minmax(420px,.96fr);
+  align-items:stretch; gap:0; border-radius:30px; overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(255,249,239,.92) 0%,rgba(255,249,239,.82) 43%,rgba(255,249,239,.08) 100%),
+    url("assets/garden-background.png") center/cover no-repeat !important;
+  border:1px solid rgba(214,178,119,.62);
+  box-shadow:0 28px 75px rgba(53,70,38,.16),inset 0 1px 0 rgba(255,255,255,.85);
+}
+.hero-copy{
+  width:100%; max-width:none; padding:clamp(36px,4vw,66px) clamp(24px,4.2vw,68px);
+  display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+  position:relative; z-index:6;
+}
+.hero-copy h1{
+  max-width:640px; color:#68172b; font-size:clamp(43px,4.3vw,70px);
+  line-height:1.04; letter-spacing:-1.8px; text-shadow:0 2px 10px rgba(255,255,255,.75);
+}
+.hero-copy .script-word{
+  color:#e64470; font-size:clamp(68px,6vw,96px); margin:0 0 10px 18px;
+  line-height:1.02; text-shadow:0 8px 24px rgba(215,56,101,.12);
+}
+.hero-copy>p{
+  max-width:590px; margin:13px 0 22px; color:#543039;
+  font-size:clamp(15px,1.2vw,18px); line-height:1.65;
+  text-shadow:0 1px 7px rgba(255,255,255,.88);
+}
+
+/* Countdown is a normal, visible panel below the wording — never on the bouquet */
+.bloom-countdown{
+  position:relative !important; inset:auto !important; left:auto !important; top:auto !important;
+  transform:none !important; width:min(100%,650px) !important; max-width:650px;
+  margin:4px 0 0 !important; padding:21px 20px 16px !important;
+  z-index:7 !important; opacity:1 !important; visibility:visible !important;
+  border-radius:27px 27px 36px 36px !important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,221,159,.22),transparent 55%),
+    linear-gradient(135deg,#4d0b1e 0%,#831b38 52%,#591126 100%) !important;
+  border:1px solid rgba(255,224,171,.95) !important;
+  box-shadow:0 15px 36px rgba(74,17,35,.24),inset 0 1px 0 rgba(255,255,255,.25),0 0 0 5px rgba(255,255,255,.3) !important;
+  backdrop-filter:none !important; -webkit-backdrop-filter:none !important;
+}
+.bloom-countdown-title{
+  display:block; color:#ffe7bd !important; margin:0 0 7px !important;
+  font:800 11px "DM Sans",sans-serif !important; letter-spacing:1.8px !important;
+  text-align:center; text-transform:uppercase;
+}
+.bloom-countdown-date{
+  margin:0 0 13px; color:#f8d79b; text-align:center;
+  font:700 11px "DM Sans",sans-serif; letter-spacing:1.4px;
+}
+.bloom-countdown-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:9px !important}
+.bloom-time{
+  padding:13px 5px 11px !important; border-radius:16px !important;
+  background:linear-gradient(160deg,#fffdf8,#ffe8dc) !important;
+  border:1px solid rgba(255,223,174,.95) !important;
+  box-shadow:inset 0 1px 0 #fff,0 6px 14px rgba(30,0,12,.18) !important;
+}
+.bloom-time b{font:800 clamp(27px,3vw,42px)/1 "Playfair Display",serif !important;color:#83132f !important}
+.bloom-time span{margin-top:7px !important;font:800 9px "DM Sans",sans-serif !important;letter-spacing:1.2px !important;color:#99535a !important}
+.bloom-countdown-foot{margin-top:11px !important;color:#ffe9c7 !important;font:italic 12px "Playfair Display",serif !important;text-align:center}
+.bloom-live{color:#ffe8b8 !important}
+
+/* Shop and collection actions remain below countdown */
+.hero-actions{margin-top:20px !important;gap:13px}
+.hero-actions .btn{padding:15px 25px;border-radius:35px;font-size:12px;letter-spacing:.5px}
+.shop-now-btn.is-locked{opacity:.56}
+
+/* Right pane: tagline is a clean text-only element, always visible and never behind flowers */
+.hero-art{
+  min-height:760px !important; height:auto !important; padding:34px 24px 20px !important;
+  display:flex !important; flex-direction:column !important; justify-content:flex-start !important;
+  align-items:center !important; gap:12px; position:relative !important;
+  overflow:visible !important; isolation:isolate; perspective:1500px;
+}
+.hero-art::before{
+  top:18%;left:8%;width:84%;height:68%;
+  background:radial-gradient(ellipse,rgba(255,255,255,.5),rgba(255,241,210,.17) 50%,transparent 74%) !important;
+}
+.hero-art>.hero-tagline{
+  position:relative !important; inset:auto !important; left:auto !important; top:auto !important;
+  width:100% !important; max-width:620px !important; margin:10px auto 0 !important;
+  padding:8px 6px 12px !important; transform:none !important; opacity:1 !important;
+  z-index:20 !important; display:block !important; text-align:center;
+  border:0 !important; border-radius:0 !important; background:transparent !important;
+  box-shadow:none !important; filter:none !important; animation:taglineSoftGlow 4s ease-in-out infinite !important;
+  pointer-events:none;
+}
+.tagline-kicker{
+  display:block; color:#49683b !important; margin:0 0 7px !important;
+  font:800 10px "DM Sans",sans-serif !important; letter-spacing:3px !important;
+  text-shadow:0 1px 6px rgba(255,255,255,.95);
+}
+.hero-tagline strong{
+  display:block; color:#74152d !important;
+  font:600 clamp(25px,2.5vw,38px)/1.18 "Playfair Display",Georgia,serif !important;
+  letter-spacing:.1px; white-space:normal; text-wrap:balance;
+  text-shadow:0 2px 9px rgba(255,255,255,.98),0 0 18px rgba(255,255,255,.65) !important;
+}
+.hero-tagline strong .tag-char{display:inline !important;opacity:1 !important;transform:none !important;animation:none !important}
+.tagline-rule{display:block;color:#bd914b;font-size:17px;margin-top:5px}
+@keyframes taglineSoftGlow{
+  0%,100%{filter:drop-shadow(0 0 0 rgba(255,235,181,0))}
+  50%{filter:drop-shadow(0 0 12px rgba(255,235,181,.8))}
+}
+
+/* Bouquet stage stays below the tagline with generous clear space */
+.bouquet-stage{
+  position:relative !important; inset:auto !important; width:100% !important;
+  flex:1 1 auto !important; min-height:0 !important; height:auto !important;
+  display:flex !important; align-items:center !important; justify-content:center !important;
+  overflow:visible !important; transform-style:preserve-3d !important;
+}
+.hero-bouquet{
+  position:relative !important; left:auto !important; bottom:auto !important;
+  display:block !important; width:min(100%,620px) !important; height:auto !important;
+  max-height:590px !important; object-fit:contain !important; object-position:center center !important;
+  opacity:1 !important; visibility:visible !important; z-index:3 !important;
+  transform-origin:50% 82% !important;
+  animation:premiumBouquetMotion 7.2s ease-in-out infinite !important;
+  filter:drop-shadow(0 28px 24px rgba(25,48,26,.30)) drop-shadow(0 0 20px rgba(255,255,255,.62)) !important;
+}
+@keyframes premiumBouquetMotion{
+  0%,100%{transform:translate3d(0,0,25px) rotateY(-5deg) rotateZ(0) scale(1)}
+  12%{transform:translate3d(0,-10px,42px) rotateY(4deg) rotateZ(.7deg) scale(1.015)}
+  28%{transform:translate3d(0,-4px,32px) rotateY(6deg) rotateZ(-.5deg) scale(1.005)}
+  31%{transform:translate3d(-4px,-4px,42px) rotateY(-7deg) rotateZ(-2deg) scale(1.015)}
+  33%{transform:translate3d(5px,1px,48px) rotateY(7deg) rotateZ(2.4deg) scale(1.025)}
+  35%{transform:translate3d(-3px,0,40px) rotateY(-5deg) rotateZ(-1.5deg) scale(1.012)}
+  39%{transform:translate3d(0,-8px,34px) rotateY(-3deg) rotateZ(.3deg) scale(1.01)}
+  60%{transform:translate3d(0,-13px,38px) rotateY(4deg) rotateZ(0) scale(1.02)}
+}
+.magic-spark{display:block !important;z-index:5 !important}
+.petal-shower{position:absolute;inset:0;z-index:6;overflow:visible;pointer-events:none}
+.flying-petal{z-index:6}
+
+/* Elegant nav on narrow screens */
+@media(max-width:1000px){
+  .topbar{flex-wrap:wrap;justify-content:center;gap:12px;padding-bottom:22px}
+  .brand{margin:0 auto}
+  .nav{order:2;width:100%;justify-content:center;gap:8px}
+  .hero-card.hero-main{grid-template-columns:minmax(0,1fr) minmax(350px,.9fr)}
+  .hero-art{min-height:700px !important}
+}
+@media(max-width:760px){
+  .topbar{min-height:0;padding:16px 12px 22px}
+  .brand{order:0}
+  .nav{order:1;flex-wrap:wrap;gap:7px}
+  .nav a{min-width:68px;padding:10px 12px 12px;font-size:11px}
+  .hero-grid{padding:10px 12px 20px}
+  .hero-card.hero-main{display:flex;flex-direction:column;min-height:0}
+  .hero-copy{padding:34px 22px 22px;align-items:stretch}
+  .hero-copy h1{font-size:clamp(39px,9vw,54px)}
+  .hero-copy .script-word{font-size:clamp(65px,14vw,82px);margin-left:8px}
+  .hero-copy>p{font-size:14px;line-height:1.6}
+  .bloom-countdown{width:100% !important;max-width:none !important;padding:17px 11px 14px !important}
+  .bloom-countdown-title{font-size:9px !important;letter-spacing:1.2px !important}
+  .bloom-countdown-date{font-size:9px;letter-spacing:1px}
+  .bloom-countdown-grid{gap:5px !important}
+  .bloom-time{padding:11px 2px 9px !important;border-radius:12px !important}
+  .bloom-time b{font-size:clamp(23px,6vw,32px) !important}
+  .bloom-time span{font-size:7px !important;letter-spacing:.7px !important}
+  .hero-actions{margin-top:17px !important}
+  .hero-art{min-height:0 !important;height:auto !important;padding:18px 12px 20px !important;gap:8px}
+  .hero-art>.hero-tagline{margin:0 auto 4px !important;padding:8px 5px !important}
+  .hero-tagline strong{font-size:clamp(24px,6vw,32px) !important}
+  .bouquet-stage{min-height:360px !important;height:390px !important;flex:none !important}
+  .hero-bouquet{width:min(100%,450px) !important;max-height:390px !important}
+  .magic-spark{font-size:20px}
+}
+@media(max-width:390px){
+  .hero-actions .btn{width:100%}
+  .bloom-time b{font-size:22px !important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-bouquet,.magic-spark,.hero-tagline,.flying-petal{animation:none !important}
+  html{scroll-behavior:auto}
+}
+
+  
+
+/* ============================================================
+   SALZ BOUQUET — PREMIUM GARDEN FINISH + SHAKE-SYNCED TAGLINE
+   This final layer intentionally overrides earlier experimental styles.
+   ============================================================ */
+.topbar{
+  min-height:112px !important;
+  padding:18px clamp(18px,4vw,66px) 25px !important;
+  gap:clamp(18px,3vw,42px) !important;
+  background:linear-gradient(180deg,rgba(255,251,244,.96),rgba(255,248,235,.78)) !important;
+  border-bottom:1px solid rgba(188,145,76,.30) !important;
+  box-shadow:0 8px 28px rgba(82,54,30,.055) !important;
+}
+.topbar::before{
+  left:4% !important;right:4% !important;bottom:9px !important;height:1px !important;
+  background:linear-gradient(90deg,transparent,rgba(190,148,76,.78),rgba(255,226,168,.9),rgba(190,148,76,.78),transparent) !important;
+}
+.topbar::after{
+  content:"✿" !important;bottom:-4px !important;font-size:19px !important;color:#c79b55 !important;
+  text-shadow:0 0 12px rgba(255,235,187,.95) !important;
+}
+.nav{
+  gap:clamp(10px,1.7vw,24px) !important;align-items:flex-start !important;
+  padding-top:5px !important;
+}
+.nav a{
+  position:relative !important;isolation:isolate !important;overflow:visible !important;
+  min-width:91px !important;padding:17px 19px 16px !important;
+  border:1px solid rgba(194,151,84,.52) !important;border-top:0 !important;
+  border-radius:0 0 27px 27px !important;
+  background:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,244,224,.88)) !important;
+  color:#654331 !important;
+  font:700 12px "DM Sans",sans-serif !important;letter-spacing:1px !important;
+  text-transform:uppercase !important;
+  box-shadow:0 9px 19px rgba(83,58,34,.09),inset 0 1px 0 rgba(255,255,255,.98) !important;
+  transform-origin:50% -24px !important;transition:transform .28s ease,box-shadow .28s ease,background .28s ease !important;
+}
+.nav a::before{
+  content:"" !important;position:absolute !important;top:-23px !important;left:50% !important;
+  width:1px !important;height:23px !important;transform:translateX(-50%) !important;
+  background:linear-gradient(#b88b4b,#e5c98e) !important;box-shadow:0 0 5px rgba(196,151,77,.25) !important;
+}
+.nav a::after{
+  content:"✿" !important;position:absolute !important;top:-32px !important;left:50% !important;
+  transform:translateX(-50%) !important;color:#c99c53 !important;font-size:15px !important;
+  text-shadow:0 1px 0 #fff,0 0 10px rgba(255,220,150,.85) !important;
+}
+.nav a:hover,.nav a.active{
+  color:#fffaf0 !important;
+  background:linear-gradient(155deg,#7a1831 0%,#a33b50 55%,#742039 100%) !important;
+  border-color:rgba(238,204,143,.92) !important;
+  box-shadow:0 13px 25px rgba(83,23,39,.22),0 0 0 3px rgba(255,244,218,.38),0 0 18px rgba(220,177,102,.28) !important;
+  transform:translateY(4px) rotate(-1.5deg) !important;
+}
+.nav a:hover::after,.nav a.active::after{color:#f2cb7f !important;filter:drop-shadow(0 0 5px #fff0c7) !important}
+.nav a:nth-child(2){margin-top:5px !important}
+.nav a:nth-child(3){margin-top:1px !important}
+.nav a:nth-child(4){margin-top:5px !important}
+
+/* Refined wordmark: crisp SALZ + graceful Bouquet, not the old single script word */
+.brand{gap:13px !important;align-items:center !important}
+.brand img{
+  width:72px !important;height:72px !important;border:3px solid #f0d9ac !important;
+  box-shadow:0 8px 23px rgba(70,40,25,.17),0 0 0 5px rgba(255,255,255,.48) !important;
+}
+.brand-copy{display:flex !important;flex-direction:column !important;align-items:flex-start !important;text-align:left !important;gap:1px !important}
+
+/* SALZ BOUQUET - LUXURY 3D GOLD LETTERING */
+
+
+
+.topbar.scrolled .brand-salz {
+  font-size: 27px !important;
+}
+
+.topbar.scrolled .brand-bouquet {
+  font-size: 39px !important;
+}
+
+.brand-tag{
+  margin:5px 0 0 2px !important;font:800 8px "DM Sans",sans-serif !important;
+  letter-spacing:2.5px !important;color:#526c3d !important;text-transform:uppercase !important;
+}
+
+/* Tagline is hidden between shakes and blooms only during the 3D shake window.
+   It is text-only: no background, panel, pill, border or box. */
+.hero-art{position:relative !important;isolation:isolate !important;perspective:1500px !important;overflow:visible !important}
+.hero-art>.hero-tagline{
+  position:absolute !important;top:5.5% !important;left:50% !important;right:auto !important;
+  z-index:80 !important;width:min(96%,650px) !important;max-width:650px !important;
+  margin:0 !important;padding:0 !important;display:block !important;
+  border:0 !important;border-radius:0 !important;background:none !important;background-image:none !important;
+  box-shadow:none !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;
+  text-align:center !important;pointer-events:none !important;
+  opacity:0;visibility:hidden;
+  transform:translate(-50%,22px) scale(.88);
+  animation:salzTaglineShakeBloom 7.2s ease-in-out infinite !important;
+  will-change:opacity,transform,filter !important;
+}
+.hero-tagline .tagline-kicker,.hero-tagline .tagline-rule{display:none !important}
+.hero-tagline strong{
+  display:inline-block !important;margin:0 !important;padding:0 !important;
+  color:#75152e !important;
+  font:600 clamp(27px,3vw,43px)/1.15 "Playfair Display",Georgia,serif !important;
+  letter-spacing:.15px !important;white-space:normal !important;text-wrap:balance !important;
+  text-shadow:0 2px 4px rgba(255,255,255,.98),0 0 13px rgba(255,232,176,.96),0 0 25px rgba(255,255,255,.72) !important;
+}
+@keyframes salzTaglineShakeBloom{
+  0%,28%{opacity:0;visibility:hidden;transform:translate(-50%,24px) scale(.84);filter:blur(7px)}
+  31%{opacity:.45;visibility:visible;transform:translate(-50%,9px) scale(.94);filter:blur(2px)}
+  36%,54%{opacity:1;visibility:visible;transform:translate(-50%,0) scale(1);filter:blur(0) drop-shadow(0 0 12px rgba(255,226,155,.72))}
+  61%{opacity:.72;visibility:visible;transform:translate(-50%,-8px) scale(1.025);filter:blur(1px)}
+  68%,100%{opacity:0;visibility:hidden;transform:translate(-50%,-18px) scale(1.06);filter:blur(6px)}
+}
+/* Keep the tagline's reveal synchronized with the bouquet's 31–39% shake. */
+.hero-bouquet{animation:premiumBouquetMotion 7.2s ease-in-out infinite !important}
+@media(max-width:1000px){
+  .topbar{gap:14px !important}
+  .nav{gap:8px !important}
+  .nav a{min-width:78px !important;padding:15px 12px 14px !important;font-size:10px !important}
+  .brand img{width:62px !important;height:62px !important}
+}
+@media(max-width:760px){
+  .topbar{padding:15px 12px 22px !important;gap:14px !important}
+  .brand{order:0 !important}
+  .brand-name{gap:6px !important}
+  .brand-salz{font-size:19px !important;letter-spacing:2px !important}
+  .brand-bouquet{font-size:34px !important}
+  .brand-tag{font-size:7px !important;letter-spacing:1.8px !important}
+  .nav{order:1 !important;width:100% !important;justify-content:center !important;gap:7px !important;padding-top:3px !important}
+  .nav a{min-width:70px !important;padding:13px 9px 12px !important;font-size:9px !important;letter-spacing:.6px !important}
+  .nav a::before{top:-15px !important;height:15px !important}
+  .nav a::after{top:-24px !important;font-size:12px !important}
+  .hero-art>.hero-tagline{top:3% !important;width:98% !important}
+  .hero-tagline strong{font-size:clamp(22px,6vw,31px) !important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art>.hero-tagline{animation:none !important;opacity:1 !important;visibility:visible !important;transform:translateX(-50%) !important}
+  .hero-bouquet{animation:none !important}
+}
+
+
+
+/* TAGLINE REPAIR: visible only during the bouquet's 3D shake.
+   Important: keyframe declarations deliberately contain no !important,
+   so the browser can animate opacity and visibility correctly. */
+.hero-art {
+  position:relative !important;
+  overflow:visible !important;
+  isolation:isolate !important;
+  perspective:1500px !important;
+}
+.hero-art > .hero-tagline {
+  position:absolute !important;
+  top:9% !important;
+  left:50% !important;
+  right:auto !important;
+  bottom:auto !important;
+  width:min(92%,620px) !important;
+  max-width:620px !important;
+  margin:0 !important;
+  padding:0 !important;
+  z-index:500 !important;
+  display:block !important;
+  text-align:center !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  background-image:none !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+  -webkit-backdrop-filter:none !important;
+  pointer-events:none !important;
+  opacity:0;
+  visibility:hidden;
+  transform:translate(-50%,22px) scale(.88);
+  animation:salzTaglineShakeReveal 7.2s ease-in-out infinite !important;
+  will-change:opacity,transform,filter;
+}
+.hero-art > .hero-tagline strong {
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  margin:0 auto !important;
+  color:#74152d !important;
+  font-family:"Playfair Display",Georgia,serif !important;
+  font-size:clamp(20px,2.15vw,32px) !important;
+  font-weight:700 !important;
+  line-height:1.18 !important;
+  letter-spacing:.1px !important;
+  white-space:normal !important;
+  overflow-wrap:normal !important;
+  text-wrap:balance !important;
+  text-shadow:0 1px 3px rgba(255,255,255,.98),0 0 12px rgba(255,239,194,.98),0 0 22px rgba(255,255,255,.7) !important;
+}
+@keyframes salzTaglineShakeReveal {
+  0%,28% {
+    opacity:0;
+    visibility:hidden;
+    transform:translate(-50%,22px) scale(.88);
+    filter:blur(6px);
+  }
+  31% {
+    opacity:.5;
+    visibility:visible;
+    transform:translate(-50%,8px) scale(.95);
+    filter:blur(2px);
+  }
+  35%,53% {
+    opacity:1;
+    visibility:visible;
+    transform:translate(-50%,0) scale(1);
+    filter:blur(0) drop-shadow(0 0 12px rgba(255,226,155,.8));
+  }
+  60% {
+    opacity:.72;
+    visibility:visible;
+    transform:translate(-50%,-7px) scale(1.02);
+    filter:blur(1px);
+  }
+  68%,100% {
+    opacity:0;
+    visibility:hidden;
+    transform:translate(-50%,-17px) scale(1.05);
+    filter:blur(5px);
+  }
+}
+/* Actual 3D bouquet movement: the shake occurs at 31–38%, matching the tagline reveal. */
+.hero-art .hero-bouquet {
+  animation:salzBouquetShakeLoop 7.2s ease-in-out infinite !important;
+  transform-origin:50% 82% !important;
+  will-change:transform,filter;
+}
+@keyframes salzBouquetShakeLoop {
+  0%,100% { transform:translateX(-50%) translate3d(0,0,38px) rotateY(-7deg) rotateX(2deg) rotateZ(0deg) scale(1); }
+  12% { transform:translateX(-50%) translate3d(0,-13px,65px) rotateY(5deg) rotateX(-2deg) rotateZ(1deg) scale(1.025); }
+  24% { transform:translateX(-50%) translate3d(0,-5px,48px) rotateY(9deg) rotateX(1deg) rotateZ(-1deg) scale(1.01); }
+  31% { transform:translateX(-50%) translate3d(-5px,-5px,55px) rotateY(-8deg) rotateZ(-2.8deg) scale(1.02); }
+  33% { transform:translateX(-50%) translate3d(6px,2px,65px) rotateY(8deg) rotateZ(3deg) scale(1.035); }
+  35% { transform:translateX(-50%) translate3d(-4px,-1px,58px) rotateY(-6deg) rotateZ(-2deg) scale(1.02); }
+  38% { transform:translateX(-50%) translate3d(3px,0,54px) rotateY(4deg) rotateZ(1.5deg) scale(1.015); }
+  48% { transform:translateX(-50%) translate3d(0,-18px,68px) rotateY(-4deg) rotateX(2deg) rotateZ(0deg) scale(1.035); }
+  70% { transform:translateX(-50%) translate3d(0,-8px,50px) rotateY(6deg) rotateX(-1deg) rotateZ(.7deg) scale(1.015); }
+}
+@media(max-width:760px) {
+  .hero-art > .hero-tagline {
+    top:6% !important;
+    width:min(94%,520px) !important;
+  }
+  .hero-art > .hero-tagline strong {
+    font-size:clamp(19px,5vw,27px) !important;
+  }
+}
+
+
+/* FINAL HERO LAYOUT: marquee headline, tagline + countdown left, copy right, bouquet right */
+.hero-grid { max-width:1540px !important; padding:0 2.2% !important; }
+.hero-card.hero-main {
+  min-height:700px !important;
+  height:auto !important;
+  display:grid !important;
+  grid-template-columns:minmax(245px,.78fr) minmax(270px,.9fr) minmax(390px,1.32fr) !important;
+  grid-template-rows:auto minmax(570px,1fr) !important;
+  align-items:center !important;
+  column-gap:clamp(16px,2vw,34px) !important;
+  row-gap:8px !important;
+  padding:12px clamp(18px,2.4vw,38px) 18px !important;
+  overflow:hidden !important;
+  background:
+    linear-gradient(90deg,rgba(255,250,239,.82) 0%,rgba(255,250,239,.60) 44%,rgba(255,250,239,.08) 100%),
+    url("assets/garden-background.png") center/cover no-repeat !important;
+}
+.headline-ribbon {
+  grid-column:1 / -1 !important;
+  grid-row:1 !important;
+  width:100% !important;
+  overflow:hidden !important;
+  position:relative !important;
+  z-index:8 !important;
+  border:1px solid rgba(211,164,91,.72) !important;
+  border-radius:999px !important;
+  padding:12px 0 !important;
+  background:linear-gradient(90deg,rgba(255,248,232,.88),rgba(255,237,218,.76),rgba(255,248,232,.88)) !important;
+  box-shadow:0 7px 22px rgba(94,30,36,.08),inset 0 1px rgba(255,255,255,.9) !important;
+}
+.headline-ribbon-track {
+  display:flex !important;
+  align-items:center !important;
+  width:max-content !important;
+  gap:70px !important;
+  white-space:nowrap !important;
+  animation:salzHeadlineMarquee 24s linear infinite !important;
+}
+.headline-ribbon-track span {
+  display:inline-flex !important;
+  align-items:center !important;
+  gap:18px !important;
+  color:#74152d !important;
+  font:600 clamp(20px,2.2vw,31px)/1.15 "Playfair Display",Georgia,serif !important;
+  letter-spacing:.3px !important;
+}
+.headline-ribbon-track i { color:#c99a4d !important; font-style:normal !important; font-size:.72em !important; }
+@keyframes salzHeadlineMarquee {
+  from { transform:translateX(0); }
+  to { transform:translateX(-50%); }
+}
+.hero-copy {
+  grid-column:1 !important;
+  grid-row:2 !important;
+  align-self:center !important;
+  width:100% !important;
+  max-width:none !important;
+  min-width:0 !important;
+  padding:24px 0 24px 4px !important;
+  z-index:6 !important;
+}
+.hero-copy .hero-tagline {
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:100% !important;
+  max-width:320px !important;
+  margin:0 0 30px !important;
+  padding:0 !important;
+  text-align:left !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(15px) scale(.96);
+  animation:salzLeftTaglineReveal 7.2s ease-in-out infinite !important;
+  z-index:12 !important;
+  pointer-events:none !important;
+}
+.hero-copy .hero-tagline .tagline-kicker {
+  display:block !important;
+  margin:0 0 7px !important;
+  color:#6d783f !important;
+  font:700 10px "DM Sans",sans-serif !important;
+  letter-spacing:2.1px !important;
+  text-transform:uppercase !important;
+}
+.hero-copy .hero-tagline strong {
+  display:block !important;
+  color:#74152d !important;
+  font:700 clamp(23px,2.1vw,31px)/1.2 "Playfair Display",Georgia,serif !important;
+  letter-spacing:0 !important;
+  white-space:normal !important;
+  text-wrap:balance !important;
+  text-shadow:0 1px 4px rgba(255,255,255,.95),0 0 13px rgba(255,245,221,.9) !important;
+}
+.hero-copy .hero-tagline .tagline-rule {
+  display:block !important;
+  margin-top:8px !important;
+  color:#c18c3e !important;
+  font-size:17px !important;
+}
+@keyframes salzLeftTaglineReveal {
+  0%,28% { opacity:0; visibility:hidden; transform:translateY(15px) scale(.96); filter:blur(5px); }
+  32% { opacity:.65; visibility:visible; transform:translateY(5px) scale(.99); filter:blur(1px); }
+  36%,55% { opacity:1; visibility:visible; transform:translateY(0) scale(1); filter:drop-shadow(0 0 10px rgba(255,224,150,.65)); }
+  62% { opacity:.72; visibility:visible; transform:translateY(-5px) scale(1.01); filter:blur(1px); }
+  69%,100% { opacity:0; visibility:hidden; transform:translateY(-13px) scale(1.03); filter:blur(5px); }
+}
+.hero-copy .bloom-countdown {
+  width:100% !important;
+  max-width:330px !important;
+  margin:0 !important;
+  position:relative !important;
+  z-index:8 !important;
+}
+.hero-text-right {
+  grid-column:2 !important;
+  grid-row:2 !important;
+  align-self:center !important;
+  position:relative !important;
+  z-index:5 !important;
+  min-width:0 !important;
+  padding:28px 4px !important;
+}
+.hero-text-right p {
+  max-width:440px !important;
+  margin:0 0 24px !important;
+  color:#54232a !important;
+  font:500 clamp(16px,1.35vw,20px)/1.75 "Playfair Display",Georgia,serif !important;
+  text-shadow:0 1px 5px rgba(255,255,255,.9) !important;
+}
+.hero-text-right .hero-actions {
+  display:flex !important;
+  flex-wrap:wrap !important;
+  gap:12px !important;
+}
+.hero-art {
+  grid-column:3 !important;
+  grid-row:2 !important;
+  min-width:0 !important;
+  min-height:570px !important;
+  height:100% !important;
+  padding:8px 0 0 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:visible !important;
+  perspective:1400px !important;
+}
+.hero-art .bouquet-stage {
+  width:100% !important;
+  min-height:540px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  position:relative !important;
+}
+.hero-art .hero-bouquet {
+  display:block !important;
+  width:min(100%,590px) !important;
+  max-height:590px !important;
+  height:auto !important;
+  object-fit:contain !important;
+  transform-origin:50% 82% !important;
+  animation:salzBouquetShakeLoop 7.2s ease-in-out infinite !important;
+  filter:drop-shadow(0 25px 22px rgba(65,28,30,.22)) !important;
+}
+@media(max-width:1100px) {
+  .hero-card.hero-main {
+    grid-template-columns:minmax(220px,.8fr) minmax(250px,1fr) !important;
+    grid-template-rows:auto auto !important;
+  }
+  .hero-copy { grid-column:1 !important; grid-row:2 !important; }
+  .hero-text-right { grid-column:2 !important; grid-row:2 !important; }
+  .hero-art {
+    grid-column:1 / -1 !important;
+    grid-row:3 !important;
+    min-height:420px !important;
+    height:420px !important;
+  }
+  .hero-art .bouquet-stage { min-height:400px !important; }
+  .hero-art .hero-bouquet { max-height:410px !important; width:min(75%,440px) !important; }
+}
+@media(max-width:700px) {
+  .hero-card.hero-main {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    gap:10px !important;
+    padding:12px 16px 20px !important;
+  }
+  .headline-ribbon { order:0 !important; padding:10px 0 !important; }
+  .headline-ribbon-track span { font-size:19px !important; }
+  .hero-copy { order:1 !important; padding:14px 2px 6px !important; }
+  .hero-copy .hero-tagline { max-width:100% !important; margin:0 0 18px !important; }
+  .hero-copy .hero-tagline strong { font-size:25px !important; }
+  .hero-copy .bloom-countdown { max-width:100% !important; }
+  .hero-text-right { order:2 !important; padding:8px 2px !important; }
+  .hero-text-right p { font-size:16px !important; line-height:1.6 !important; }
+  .hero-text-right .hero-actions { justify-content:flex-start !important; }
+  .hero-art { order:3 !important; min-height:340px !important; height:340px !important; }
+  .hero-art .bouquet-stage { min-height:330px !important; }
+  .hero-art .hero-bouquet { width:min(92%,340px) !important; max-height:340px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .headline-ribbon-track { animation:none !important; }
+  .hero-copy .hero-tagline { animation:none !important; opacity:1 !important; visibility:visible !important; transform:none !important; }
+}
+
+
+
+/* SALZ BOUQUET — MODERN IVORY HERO (clean layout based on the existing HTML) */
+:root {
+  --wine:#7d1834 !important;
+  --wine-dark:#5f1028 !important;
+  --cream:#fbf7ed !important;
+  --cream-2:#f3ead9 !important;
+  --gold:#c69a53 !important;
+  --ink:#4f2630 !important;
+}
+body,.site-shell { background:#fbf7ed !important; }
+.site-shell {
+  background:
+    radial-gradient(ellipse at 85% 16%,rgba(226,196,139,.20),transparent 31%),
+    radial-gradient(ellipse at 8% 82%,rgba(238,216,190,.30),transparent 34%),
+    #fbf7ed !important;
+}
+.hero-grid { max-width:1600px !important; padding:18px 2.4% 28px !important; }
+.hero-card.hero-main {
+  min-height:700px !important;
+  display:grid !important;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr) !important;
+  grid-template-rows:auto auto auto !important;
+  column-gap:clamp(22px,3vw,54px) !important;
+  row-gap:0 !important;
+  align-items:center !important;
+  padding:22px clamp(24px,4vw,64px) 30px !important;
+  overflow:hidden !important;
+  border:1px solid rgba(190,151,91,.35) !important;
+  border-radius:30px !important;
+  background:
+    radial-gradient(ellipse at 77% 48%,rgba(255,255,255,.96) 0%,rgba(255,255,255,.50) 25%,transparent 53%),
+    linear-gradient(115deg,#fffdf7 0%,#f8f1e4 52%,#f4ead9 100%) !important;
+  box-shadow:0 24px 70px rgba(91,53,39,.10),inset 0 1px 0 rgba(255,255,255,.95) !important;
+}
+.headline-ribbon {
+  grid-column:1 / -1 !important;
+  grid-row:1 !important;
+  align-self:start !important;
+  margin:0 0 22px !important;
+  padding:10px 0 !important;
+  border:1px solid rgba(198,154,83,.42) !important;
+  border-radius:999px !important;
+  background:rgba(255,253,247,.76) !important;
+  box-shadow:0 6px 20px rgba(100,65,39,.05) !important;
+  backdrop-filter:blur(10px) !important;
+}
+.headline-ribbon-track { gap:46px !important; animation-duration:32s !important; }
+.headline-ribbon-track span { color:#76203a !important; font-size:clamp(18px,1.8vw,26px) !important; }
+.hero-copy {
+  grid-column:1 !important;
+  grid-row:2 !important;
+  align-self:end !important;
+  width:100% !important;
+  max-width:620px !important;
+  min-width:0 !important;
+  padding:18px 0 8px !important;
+  z-index:5 !important;
+}
+.hero-copy .hero-tagline {
+  position:relative !important;
+  inset:auto !important;
+  display:block !important;
+  width:100% !important;
+  max-width:560px !important;
+  margin:0 0 24px !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  text-align:left !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  transform:none !important;
+  animation:none !important;
+}
+.hero-copy .hero-tagline .tagline-kicker {
+  display:block !important;
+  margin:0 0 12px !important;
+  color:#8a784d !important;
+  font:700 10px "DM Sans",sans-serif !important;
+  letter-spacing:2.8px !important;
+}
+.hero-copy .hero-tagline strong {
+  display:block !important;
+  max-width:560px !important;
+  color:#702039 !important;
+  font:600 clamp(38px,4.1vw,62px)/1.08 "Playfair Display",Georgia,serif !important;
+  letter-spacing:-1.2px !important;
+  text-shadow:none !important;
+}
+.hero-copy .hero-tagline .tagline-rule { margin-top:12px !important; color:#bd9656 !important; }
+.hero-copy .bloom-countdown {
+  position:relative !important;
+  left:auto !important; top:auto !important; right:auto !important; bottom:auto !important;
+  transform:none !important;
+  width:min(100%,490px) !important;
+  max-width:490px !important;
+  margin:0 !important;
+  padding:16px 18px 13px !important;
+  border:1px solid rgba(198,154,83,.48) !important;
+  border-radius:22px !important;
+  background:linear-gradient(135deg,#6e1732,#8b2946) !important;
+  box-shadow:0 12px 30px rgba(86,26,46,.18),inset 0 1px 0 rgba(255,255,255,.18) !important;
+  backdrop-filter:none !important;
+  animation:none !important;
+}
+.hero-copy .bloom-countdown::before,.hero-copy .bloom-countdown::after { font-size:18px !important; top:8px !important; }
+.hero-copy .bloom-countdown-title { font-size:10px !important; letter-spacing:1.5px !important; margin-bottom:10px !important; }
+.hero-copy .bloom-countdown-grid { gap:7px !important; }
+.hero-copy .bloom-time { padding:9px 4px 8px !important; border-radius:12px !important; }
+.hero-copy .bloom-time b { font-size:clamp(22px,2.2vw,30px) !important; }
+.hero-copy .bloom-time span { font-size:7px !important; }
+.hero-copy .bloom-countdown-date { margin-top:8px !important; }
+.hero-copy .bloom-countdown-foot { margin-top:7px !important; }
+.hero-text-right {
+  grid-column:1 !important;
+  grid-row:3 !important;
+  align-self:start !important;
+  width:100% !important;
+  max-width:590px !important;
+  min-width:0 !important;
+  padding:18px 0 12px !important;
+  z-index:5 !important;
+}
+.hero-text-right p {
+  max-width:560px !important;
+  margin:0 0 18px !important;
+  color:#5b3b3b !important;
+  font:400 clamp(15px,1.2vw,18px)/1.7 "DM Sans",sans-serif !important;
+  text-shadow:none !important;
+}
+.hero-text-right .hero-actions { gap:12px !important; }
+.hero-text-right .btn { padding:14px 23px !important; border-radius:999px !important; font-size:12px !important; }
+.hero-text-right .btn:first-child { background:#7d1834 !important; box-shadow:0 9px 22px rgba(125,24,52,.18) !important; }
+.hero-text-right .shop-now-btn { background:transparent !important; color:#7d1834 !important; border:1px solid rgba(125,24,52,.35) !important; box-shadow:none !important; }
+.hero-art {
+  grid-column:2 !important;
+  grid-row:2 / 4 !important;
+  align-self:stretch !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:600px !important;
+  height:100% !important;
+  padding:12px 0 0 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  position:relative !important;
+  overflow:visible !important;
+  perspective:1200px !important;
+}
+.hero-art::before {
+  content:"" !important;
+  position:absolute !important;
+  width:min(94%,640px) !important;
+  aspect-ratio:1 !important;
+  left:50% !important; top:50% !important;
+  transform:translate(-50%,-48%) !important;
+  border-radius:50% !important;
+  background:radial-gradient(circle,rgba(255,255,255,.98) 0%,rgba(244,226,196,.52) 48%,rgba(244,226,196,0) 72%) !important;
+  z-index:0 !important;
+}
+.hero-art .bouquet-stage {
+  position:relative !important;
+  inset:auto !important;
+  width:100% !important;
+  height:100% !important;
+  min-height:600px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:visible !important;
+  z-index:2 !important;
+}
+.hero-art .hero-bouquet {
+  position:relative !important;
+  left:auto !important; right:auto !important; bottom:auto !important;
+  display:block !important;
+  width:min(100%,680px) !important;
+  height:auto !important;
+  max-height:650px !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  margin:0 auto !important;
+  transform-origin:50% 85% !important;
+  animation:salzIvoryFloat 6s ease-in-out infinite !important;
+  filter:drop-shadow(0 28px 24px rgba(77,42,43,.20)) !important;
+}
+@keyframes salzIvoryFloat {
+  0%,100% { transform:translateY(0) rotate(-.5deg) scale(1); }
+  50% { transform:translateY(-12px) rotate(.7deg) scale(1.012); }
+}
+.hero-art .magic-spark { color:#c49a55 !important; text-shadow:0 0 12px rgba(255,255,255,.9) !important; }
+/* Keep the product photograph clean: no headline/countdown layered over it. */
+.hero-art > .hero-tagline,.hero-art .launch-glitter,.hero-art .bloom-countdown { display:none !important; }
+@media(max-width:1050px) {
+  .hero-card.hero-main { grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important; min-height:680px !important; padding:20px 28px 26px !important; }
+  .hero-copy { grid-column:1 !important; grid-row:2 !important; }
+  .hero-text-right { grid-column:1 !important; grid-row:3 !important; }
+  .hero-art { grid-column:2 !important; grid-row:2 / 4 !important; min-height:550px !important; }
+  .hero-art .bouquet-stage { min-height:550px !important; }
+}
+@media(max-width:700px) {
+  .hero-grid { padding:10px 10px 20px !important; }
+  .hero-card.hero-main { display:flex !important; flex-direction:column !important; align-items:stretch !important; min-height:0 !important; padding:12px 18px 20px !important; gap:0 !important; border-radius:22px !important; }
+  .headline-ribbon { order:0 !important; margin-bottom:8px !important; }
+  .headline-ribbon-track span { font-size:17px !important; }
+  .hero-copy { order:1 !important; width:100% !important; padding:22px 2px 6px !important; }
+  .hero-copy .hero-tagline { margin-bottom:18px !important; }
+  .hero-copy .hero-tagline strong { font-size:clamp(36px,10vw,48px) !important; }
+  .hero-copy .bloom-countdown { max-width:100% !important; }
+  .hero-text-right { order:2 !important; width:100% !important; padding:16px 2px 8px !important; }
+  .hero-text-right p { font-size:15px !important; }
+  .hero-art { order:3 !important; width:100% !important; min-height:390px !important; height:390px !important; padding:0 !important; }
+  .hero-art .bouquet-stage { min-height:390px !important; height:390px !important; }
+  .hero-art .hero-bouquet { width:min(100%,410px) !important; max-height:390px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-art .hero-bouquet { animation:none !important; }
+}
+
+/* CLASSY SALZ BOUQUET NAVIGATION */
+
+.topbar {
+    background: rgba(250, 246, 239, 0.92);
+    border-bottom: 1px solid rgba(153, 112, 77, 0.18);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    position: relative;
+    color: #713247 !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 0;
+    height: 1px;
+    background: #B18A5A;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+    width: 100%;
+}
+
+.nav a:hover {
+    color: #A77B50 !important;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 11px;
+        letter-spacing: 0.7px;
+    }
+}
+
+/* CLASSY SALZ BOUQUET NAVIGATION */
+
+.topbar {
+    background: rgba(250, 246, 239, 0.92);
+    border-bottom: 1px solid rgba(153, 112, 77, 0.18);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    position: relative;
+    color: #713247 !important;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 0;
+    height: 1px;
+    background: #B18A5A;
+    transition: width 0.3s ease;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+    width: 100%;
+}
+
+.nav a:hover {
+    color: #A77B50 !important;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 11px;
+        letter-spacing: 0.7px;
+    }
+}
+/* Clean premium navigation */
+.topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 30px !important;
+  padding: 18px 5% !important;
+  background: #faf6ef !important;
+  border-bottom: 1px solid #e8ddcf !important;
+  box-shadow: 0 3px 14px rgba(70, 40, 30, 0.04) !important;
+}
+
+.brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 48px !important;
+  height: 48px !important;
+  object-fit: contain !important;
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+.nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 30px !important;
+}
+
+.nav a {
+  min-width: auto !important;
+  padding: 10px 0 !important;
+  color: #593b3d !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.2px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.nav a::before,
+.nav a::after {
+  display: none !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #a77b50 !important;
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column-reverse !important;
+    gap: 12px !important;
+    padding: 14px 12px !important;
+  }
+
+  .brand-name {
+    font-size: 24px !important;
+  }
+
+  .brand img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .nav {
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 20px !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: 0.7px !important;
+  }
+}
+
+/* SALZ BOUQUET — PREMIUM FLAT MENU */
+
+.topbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 18px 5% !important;
+  gap: 30px !important;
+  background: #fbf8f2 !important;
+  border-bottom: 1px solid #dfc9a8 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 46px !important;
+  height: 46px !important;
+  object-fit: contain !important;
+}
+
+.brand-copy {
+  display: block !important;
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+.nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 32px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.nav a {
+  position: relative !important;
+  min-width: auto !important;
+  padding: 10px 0 !important;
+  color: #563c40 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.3px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: color 0.3s ease !important;
+}
+
+.nav a::before {
+  display: none !important;
+}
+
+.nav a::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 3px !important;
+  top: auto !important;
+  width: 0 !important;
+  height: 1px !important;
+  background: #b18a5a !important;
+  transition: width 0.3s ease !important;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100% !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #a77b50 !important;
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column-reverse !important;
+    gap: 12px !important;
+    padding: 14px 12px !important;
+  }
+
+  .brand-name {
+    font-size: 24px !important;
+  }
+
+  .brand img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  .nav {
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 22px !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: 0.7px !important;
+  }
+}
+
+/* =================================
+   SALZ BOUQUET — LUXURY 3D HEADER
+================================= */
+
+.topbar {
+  position: relative !important;
+  z-index: 50 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  min-height: 105px !important;
+  padding: 16px clamp(18px, 4vw, 65px) !important;
+  gap: 30px !important;
+  background: linear-gradient(
+    180deg, #fffaf1, #f8efe2
+  ) !important;
+  border: none !important;
+  border-bottom: 1px solid #d9bd8b !important;
+  border-radius: 0 !important;
+  box-shadow: 0 5px 18px rgba(80, 45, 30, .07) !important;
+}
+
+.topbar::before {
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: 2px !important;
+  background: linear-gradient(
+    90deg, #e7d3aa, #b58a48, #f4e5c3, #b58a48, #e7d3aa
+  ) !important;
+}
+
+.topbar::after {
+  display: none !important;
+}
+
+/* BRAND POSITION */
+
+.brand {
+  order: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+  text-decoration: none !important;
+}
+
+.brand img {
+  width: 66px !important;
+  height: 66px !important;
+  object-fit: contain !important;
+  border-radius: 50% !important;
+  border: 2px solid #d8b777 !important;
+  box-shadow: 0 5px 12px rgba(70, 35, 25, .16) !important;
+}
+
+.brand-copy {
+  display: block !important;
+}
+
+.brand-name {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 7px !important;
+  white-space: nowrap !important;
+}
+
+
+.brand-bouquet {
+  font-family: "Great Vibes", cursive !important;
+  font-size: clamp(39px, 4vw, 53px) !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  color: #8e203d !important;
+  text-shadow:
+   0 0 1px rgba(255, 225, 210, 0.8),    0 2px 8px rgba(166, 80, 100, 0.25),    0 5px 16px rgba(117, 20, 44, 0.16) !important
+}
+
+.brand-tag {
+  display: none !important;
+}
+
+/* CLEAN NAVIGATION */
+
+.nav {
+  order: 1 !important;
+  margin-left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: clamp(20px, 3vw, 42px) !important;
+  background: transparent !important;
+}
+
+.nav a {
+  position: relative !important;
+  min-width: auto !important;
+  margin: 0 !important;
+  padding: 12px 0 !important;
+  color: #593b3d !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transform: none !important;
+  transition: color .3s ease !important;
+}
+
+.nav a::before {
+  display: none !important;
+}
+
+.nav a::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: auto !important;
+  bottom: 3px !important;
+  width: 0 !important;
+  height: 2px !important;
+  background: #b58a48 !important;
+  transition: width .3s ease !important;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100% !important;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #8a263f !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column !important;
+    min-height: auto !important;
+    gap: 12px !important;
+    padding: 14px 10px 17px !important;
+  }
+
+  .brand {
+    order: 0 !important;
+  }
+
+  .brand img {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  .brand-salz {
+    font-size: 23px !important;
+  }
+
+  .brand-bouquet {
+    font-size: 36px !important;
+  }
+
+  .nav {
+    order: 1 !important;
+    width: 100% !important;
+    justify-content: center !important;
+    gap: clamp(13px, 4vw, 25px) !important;
+    flex-wrap: wrap !important;
+  }
+
+  .nav a {
+    font-size: 10px !important;
+    letter-spacing: .5px !important;
+  }
+}
+/* SALZ BOUQUET - PREMIUM SCROLL HEADER */
+
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  transition: min-height .35s ease,
+              padding .35s ease,
+              box-shadow .35s ease,
+              background .35s ease !important;
+}
+
+/* Premium scrolling header */
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  transition: min-height .35s ease,
+              padding .35s ease,
+              box-shadow .35s ease !important;
+}
+
+.topbar.scrolled {
+  min-height: 72px !important;
+  padding-top: 7px !important;
+  padding-bottom: 7px !important;
+  background: #fffaf1 !important;
+  box-shadow: 0 5px 20px rgba(65,30,30,.12) !important;
+}
+
+.topbar.scrolled .brand img {
+  width: 48px !important;
+  height: 48px !important;
+}
+
+.topbar.scrolled .brand-salz {
+  font-size: 27px !important;
+}
+
+.topbar.scrolled .brand-bouquet {
+  font-size: 39px !important;
+}
+/* Brand container */
+.brand-name {
+    display: flex !important;
+    align-items: baseline !important;
+    gap: 7px !important;
+    white-space: nowrap !important;
+
+    font-family: "Bodoni Moda", Georgia, serif !important;
+    font-size: clamp(30px, 2.8vw, 40px) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px !important;
+    line-height: 1 !important;
+
+    color: #75142c !important;
+    text-transform: none !important;
+
+    text-shadow:
+        0 0 1px rgba(255, 225, 210, 0.8),    0 2px 8px rgba(166, 80, 100, 0.25),    0 5px 16px rgba(117, 20, 44, 0.16) !important
+}
+
+/* Salz */
+.brand-salz {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-weight: 700 !important;
+    color: #75142c !important;
+}
+
+/* Bouquet */
+.brand-bouquet {
+    font-family: "Cormorant Garamond", Georgia, serif !important;
+    font-weight: 500 !important;
+    color: #a75c64 !important;
+}
+
+/* Brand tagline */
+.brand-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 2px !important;
+}
+/* Brand tagline / subtitle */
+.brand-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+    gap: 2px !important;
+}
+</style>
+</head>
+<body>
+<div class="site-shell">
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="brand" href="#home" aria-label="Salz Bouquet home">
+      <img data-image="logo"
+       src="assets/salz-bouquet-logo.jpg"
+       alt="Salz Bouquet logo">
+
+      <span class="brand-copy">
+        <span class="brand-name">
+          <span class="brand-salz">Salz</span>
+            <em class="brand-bouquet">Bouquet</em>
+          </span>
+        </span>
+    </a>
+  </header>
+
+  <main id="home">
+    <section class="hero-grid" aria-label="Salz Bouquet handmade bouquet collection">
+      <article class="hero-card hero-main">
+
+        <div class="headline-ribbon" aria-label="Salz Bouquet handmade gifts">
+          <div class="headline-ribbon-track">
+            <span>Handmade With Love <i>✦</i> Beautiful Pipe Cleaner Bouquets <i>✦</i> Make Every Moment Special</span>
+            <span aria-hidden="true">Handmade With Love <i>✦</i> Beautiful Pipe Cleaner Bouquets <i>✦</i> Make Every Moment Special</span>
+          </div>
+        </div>
+
+
+        <div class="hero-copy">
+          <div class="hero-tagline" aria-label="Make every moment special">
+            <span class="tagline-kicker">Handmade with love</span>
+            <strong>Make Every Moment Special</strong>
+            <span class="tagline-rule">✦ ✿ ✦</span>
+          </div>
+
+          <div class="bloom-countdown" id="launchCountdown" aria-live="polite">
+            <div class="bloom-countdown-title">✿ COUNTDOWN TO OUR OFFICIAL LAUNCH ✿</div>
+            <div class="bloom-countdown-grid">
+              <div class="bloom-time"><b id="days">00</b><span>Days</span></div>
+              <div class="bloom-time"><b id="hours">00</b><span>Hours</span></div>
+              <div class="bloom-time"><b id="minutes">00</b><span>Minutes</span></div>
+              <div class="bloom-time"><b id="seconds">00</b><span>Seconds</span></div>
+            </div>
+            <div class="bloom-countdown-date">01 DECEMBER 2026 · 12:00 AM IST</div>
+            <div class="bloom-countdown-foot">A little magic is about to bloom</div>
+          </div>
+        </div>
+
+        <div class="hero-text-right">
+          <p>Every flower tells a story. Every gift carries a feeling. Discover beautiful handmade bouquets and thoughtful gifts, created to make your special moments even more memorable.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#collection">EXPLORE OUR COLLECTION <span>→</span></a>
+            <a class="btn shop-now-btn is-live" id="shopNowButton" href="https://yentto.com/s/salzbouquet" target="_blank" rel="noopener noreferrer">SHOP NOW <span>✦</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Salz Bouquet signature floral arrangement">
+          <div class="bouquet-stage">
+            <div class="petal-shower" aria-hidden="true"></div>
+            <span class="magic-spark spark-a">✦</span>
+            <span class="magic-spark spark-b">✧</span>
+            <span class="magic-spark spark-c">✦</span>
+            <span class="magic-spark spark-d">✧</span>
+            <img class="hero-bouquet" data-image="hero" src="assets/hero-bouquet-transparent.png" alt="Colourful handmade Salz Bouquet pipe-cleaner flower arrangement">
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="section-kicker">A special moment is coming</div>
+      <h2>Celebrate the Joy of Gifting</h2>
+      <p>From charming handmade bouquets to lovely gifts, <strong>Salz Bouquet</strong> is bringing you beautiful ways to express love, celebrate happiness and create unforgettable memories.</p>
+    </section>
+
+    <section class="collection-wrap" id="collection">
+      <div class="collection-panel">
+        <div class="collection-copy">
+          <div class="mini">A little something special</div>
+          <h2>Flowers That<br>Speak from the Heart</h2>
+          <div class="gold-rule">♥</div>
+          <p>Beautiful creations, handmade with care.<br>Find the perfect little surprise for someone special.</p>
+        </div>
+        <div class="flower-card"><img data-image="red" src="assets/collection-red.jpg" alt="Red rose bouquet"><span>Classic Romance</span></div>
+        <div class="flower-card"><img data-image="pink" src="assets/collection-pink.jpg" alt="Pink rose bouquet"><span>Blush of Love</span></div>
+        <div class="flower-card"><img data-image="sunflower" src="assets/collection-sunflower.jpg" alt="Sunflower bouquet"><span>Sunny Smiles</span></div>
+        <div class="flower-card"><img data-image="purple" src="assets/collection-purple.jpg" alt="Purple and white bouquet"><span>Lavender Dreams</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Salz Bouquet</div>
+      <div class="footer-col"><strong>Make Every Moment Special.</strong><br>Handmade with love. Gifted with happiness.</div>
+      <div class="footer-col"><div class="socials"><span>Follow Us</span><a class="instagram-link" href="https://www.instagram.com/salz_bouquet/" target="_blank" rel="noopener noreferrer" aria-label="Follow Salz Bouquet on Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="white" stroke-width="2"/><circle cx="12" cy="12" r="4.2" stroke="white" stroke-width="2"/><circle cx="17.6" cy="6.7" r="1.2" fill="white"/></svg><span class="instagram-handle">@salz_bouquet</span></a><a class="whatsapp-link" href="https://wa.me/qr/FRXUGDHAJWYBJ1?s=v" target="_blank" rel="noopener noreferrer" aria-label="Chat with Salz Bouquet on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.6 0 .28 5.3.28 11.83c0 2.08.55 4.12 1.59 5.92L.18 24l6.4-1.67a11.9 11.9 0 0 0 5.55 1.38h.01c6.53 0 11.85-5.31 11.86-11.84a11.78 11.78 0 0 0-3.48-8.39ZM12.14 21.7h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.8.99 1.02-3.7-.23-.38a9.82 9.82 0 0 1-1.51-5.2c0-5.44 4.43-9.87 9.88-9.87a9.8 9.8 0 0 1 6.98 2.9 9.8 9.8 0 0 1 2.89 6.99c0 5.44-4.43 9.86-9.86 9.86Zm5.42-7.39c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.68-2.08-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.49s1.08 2.88 1.23 3.08c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg></a></div></div>
+      <div class="footer-col copyright">© 2026 Salz Bouquet. All Rights Reserved.</div>
+    </div>
+  </footer>
+</div>
+
+
+
+<script>
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+
+  // LAUNCH SETTINGS — replace this URL with your actual checkout/product link.
+  const PURCHASE_URL = 'https://yentto.com/s/salzbouquet';
+  // Launch moment is midnight in India Standard Time on 1 December 2026.
+  const launchAt = Date.parse('2026-12-01T00:00:00+05:30');
+  function updateCountdown() {
+    const target = $('launchCountdown');
+    const shop = $('shopNowButton');
+    const diff = launchAt - Date.now();
+    if (diff <= 0) {
+      if (target && !target.dataset.live) {
+        target.dataset.live = 'true';
+        target.innerHTML = '<div class="bloom-live">✿ WE ARE LIVE! ✿</div><div class="bloom-countdown-foot">Our flowers are ready to make your moments special</div>';
+      }
+      if (shop) {
+        shop.classList.remove('is-locked'); shop.classList.add('is-live');
+        shop.removeAttribute('aria-disabled'); shop.removeAttribute('tabindex');
+        shop.href = PURCHASE_URL;
+        shop.setAttribute('target','_blank'); shop.setAttribute('rel','noopener noreferrer');
+        shop.onclick = function(event) {
+          if (PURCHASE_URL.includes('YOUR-PURCHASE-LINK-HERE')) {
+            event.preventDefault();
+            alert('Add your real purchasing URL in PURCHASE_URL before launch day.');
+          }
+        };
+      }
+      return;
+    }
+    if (shop) {
+      shop.classList.remove('is-locked');
+      shop.classList.add('is-live');
+      shop.removeAttribute('aria-disabled');
+      shop.removeAttribute('tabindex');
+      shop.href = PURCHASE_URL;
+      shop.setAttribute('target','_blank');
+      shop.setAttribute('rel','noopener noreferrer');
+      shop.onclick = null;
+    }
+    if (!target || target.dataset.live === 'true') return;
+    const values = {
+      days: Math.floor(diff / 86400000),
+      hours: Math.floor((diff % 86400000) / 3600000),
+      minutes: Math.floor((diff % 3600000) / 60000),
+      seconds: Math.floor((diff % 60000) / 1000)
+    };
+    Object.entries(values).forEach(([id, value]) => {
+      const node = $(id);
+      if (node) node.textContent = String(value).padStart(2, '0');
+    });
+  }
+  updateCountdown();
+  window.setInterval(updateCountdown, 1000);
+
+  // IndexedDB stores uploaded images without localStorage's small size limit.
+  const DB_NAME = 'salzBouquetPhotoStudio';
+  const STORE = 'photos';
+  function openDB() {
+    return new Promise((resolve, reject) => {
+      if (!('indexedDB' in window)) return reject(new Error('IndexedDB is not available in this browser.'));
+      const request = indexedDB.open(DB_NAME, 1);
+      request.onupgradeneeded = () => {
+        const db = request.result;
+        if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE);
+      };
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error || new Error('Could not open photo storage.'));
+    });
+  }
+  async function dbGet(key) {
+    const db = await openDB();
+    return new Promise((resolve, reject) => {
+      const req = db.transaction(STORE, 'readonly').objectStore(STORE).get(key);
+      req.onsuccess = () => { resolve(req.result || null); db.close(); };
+      req.onerror = () => { reject(req.error); db.close(); };
+    });
+  }
+  async function dbSet(key, value) {
+    const db = await openDB();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, 'readwrite');
+      tx.objectStore(STORE).put(value, key);
+      tx.oncomplete = () => { resolve(); db.close(); };
+      tx.onerror = () => { reject(tx.error); db.close(); };
+      tx.onabort = () => { reject(tx.error || new Error('Photo save was cancelled.')); db.close(); };
+    });
+  }
+  async function dbDelete(key) {
+    const db = await openDB();
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(STORE, 'readwrite');
+      tx.objectStore(STORE).delete(key);
+      tx.oncomplete = () => { resolve(); db.close(); };
+      tx.onerror = () => { reject(tx.error); db.close(); };
+    });
+  }
+
+  const defaults = {
+    logo: 'assets/salz-bouquet-logo.jpg',
+    hero: 'assets/hero-bouquet-transparent.png',
+    red: 'assets/collection-red.jpg',
+    pink: 'assets/collection-pink.jpg',
+    sunflower: 'assets/collection-sunflower.jpg',
+    purple: 'assets/collection-purple.jpg'
+  };
+  const imageTargets = {};
+  document.querySelectorAll('[data-image]').forEach(img => {
+    const key = img.dataset.image;
+    if (!imageTargets[key]) imageTargets[key] = [];
+    imageTargets[key].push(img);
+  });
+  const objectUrls = new Map();
+  function setImage(key, source) {
+    (imageTargets[key] || []).forEach(img => {
+      img.src = source;
+      if (key === 'hero') img.style.opacity = '1';
+    });
+  }
+  function fileToBlob(file) {
+    return new Promise((resolve, reject) => {
+      if (!file || !file.type || !file.type.startsWith('image/')) return reject(new Error('Please select a valid image file.'));
+      const reader = new FileReader();
+      reader.onload = () => resolve(new Blob([reader.result], {type:file.type}));
+      reader.onerror = () => reject(new Error('The selected image could not be read.'));
+      reader.readAsArrayBuffer(file);
+    });
+  }
+  function blobUrl(blob, key) {
+    if (objectUrls.has(key)) URL.revokeObjectURL(objectUrls.get(key));
+    const url = URL.createObjectURL(blob);
+    objectUrls.set(key, url);
+    return url;
+  }
+  async function loadSavedPhotos() {
+    for (const key of Object.keys(defaults)) {
+      try {
+        const blob = await dbGet('slot:' + key);
+        if (blob) setImage(key, blobUrl(blob, 'slot:' + key));
+      } catch (err) { console.warn('Could not load saved photo', key, err); }
+    }
+  }
+
+  const panel = $('editPanel');
+  const toggle = $('editorToggle');
+  function openEditor() {
+    if (!panel) return;
+    panel.classList.add('open');
+    document.body.classList.add('editing');
+    panel.setAttribute('aria-hidden', 'false');
+  }
+  function closeEditor() {
+    if (!panel) return;
+    panel.classList.remove('open');
+    document.body.classList.remove('editing');
+    panel.setAttribute('aria-hidden', 'true');
+  }
+  if (toggle) toggle.addEventListener('click', () => panel && panel.classList.contains('open') ? closeEditor() : openEditor());
+  if ($('closeEditor')) $('closeEditor').addEventListener('click', closeEditor);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeEditor(); });
+
+  document.querySelectorAll('input[type="file"][data-target]').forEach(input => {
+    input.addEventListener('change', async () => {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const key = input.dataset.target;
+      const status = $('photoStatus');
+      try {
+        if (status) status.textContent = 'Saving ' + key + ' photo…';
+        const blob = await fileToBlob(file);
+        await dbSet('slot:' + key, blob);
+        setImage(key, blobUrl(blob, 'slot:' + key));
+        if (status) status.textContent = '✓ ' + key + ' photo updated and saved in this browser.';
+      } catch (err) {
+        if (status) status.textContent = 'Could not save photo: ' + err.message;
+        alert(err.message || 'Could not save this photo.');
+      }
+      input.value = '';
+    });
+  });
+
+  // Reset the original image for each photo slot.
+  document.querySelectorAll('[data-reset-target]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const key = button.dataset.resetTarget;
+      try {
+        await dbDelete('slot:' + key);
+        setImage(key, defaults[key]);
+        const status = $('photoStatus');
+        if (status) status.textContent = 'Original ' + key + ' photo restored.';
+      } catch (err) { alert('Could not reset photo: ' + err.message); }
+    });
+  });
+  if ($('resetPhotos')) $('resetPhotos').addEventListener('click', async () => {
+    for (const key of Object.keys(defaults)) {
+      try { await dbDelete('slot:' + key); setImage(key, defaults[key]); } catch (err) { console.warn(err); }
+    }
+    document.querySelectorAll('input[type="file"]').forEach(input => input.value = '');
+    if ($('photoStatus')) $('photoStatus').textContent = 'All original photos restored.';
+  });
+
+  // User-added collection images, also saved in IndexedDB.
+  const collectionPanel = document.querySelector('.collection-panel');
+  const addedCardsKey = 'addedCards';
+  async function readAddedCards() { return (await dbGet(addedCardsKey)) || []; }
+  async function renderAddedCards() {
+    if (!collectionPanel) return;
+    document.querySelectorAll('.added-flower-card').forEach(card => card.remove());
+    const cards = await readAddedCards();
+    cards.forEach((item, index) => {
+      const card = document.createElement('div');
+      card.className = 'flower-card added-flower-card';
+      const img = document.createElement('img');
+      img.src = blobUrl(item.image, 'added:' + index);
+      img.alt = item.name || 'Salz Bouquet collection';
+      const label = document.createElement('span'); label.textContent = item.name || 'New Bouquet';
+      const remove = document.createElement('button');
+      remove.type = 'button'; remove.className = 'remove-added'; remove.textContent = '×';
+      remove.setAttribute('aria-label', 'Remove ' + label.textContent);
+      remove.addEventListener('click', async () => {
+        const updated = await readAddedCards(); updated.splice(index, 1);
+        await dbSet(addedCardsKey, updated); await renderAddedCards();
+      });
+      card.append(img, label, remove); collectionPanel.appendChild(card);
+    });
+    collectionPanel.classList.toggle('has-many', cards.length > 0);
+  }
+  if ($('addBouquet')) $('addBouquet').addEventListener('click', async () => {
+    const fileInput = $('newBouquetImage');
+    const nameInput = $('newBouquetName');
+    const file = fileInput && fileInput.files && fileInput.files[0];
+    if (!file) { alert('Please choose a bouquet photo first.'); return; }
+    try {
+      const blob = await fileToBlob(file);
+      const cards = await readAddedCards();
+      cards.push({name:(nameInput.value || '').trim() || 'New Bouquet', image:blob});
+      await dbSet(addedCardsKey, cards);
+      await renderAddedCards();
+      nameInput.value = ''; fileInput.value = '';
+      if ($('photoStatus')) $('photoStatus').textContent = 'New bouquet added to your collection.';
+    } catch (err) { alert('Could not add photo: ' + err.message); }
+  });
+
+  loadSavedPhotos();
+  renderAddedCards().catch(err => console.warn('Collection load failed', err));
+})();
+</script>
+
+<script>
+/* Independent launch countdown safeguard — 1 December 2026, 00:00 India time. */
+(function(){
+  const launchTime = new Date('2026-12-01T00:00:00+05:30').getTime();
+  const byId = id => document.getElementById(id);
+  function paintLaunchCountdown(){
+    const box=byId('launchCountdown');
+    const shop=byId('shopNowButton');
+    if(!box) return;
+    const left=launchTime-Date.now();
+    if(left<=0){
+      if(!box.dataset.live){box.dataset.live='1';box.innerHTML='<div class="bloom-live">✿ WE ARE LIVE! ✿</div><div class="bloom-countdown-foot">Our flowers are ready to make your moments special</div>';}
+      if(shop){shop.classList.remove('is-locked');shop.classList.add('is-live');shop.removeAttribute('aria-disabled');shop.removeAttribute('tabindex');shop.href='https://yentto.com/s/salzbouquet';shop.target='_blank';shop.rel='noopener noreferrer';}
+      return;
+    }
+    const vals={days:Math.floor(left/86400000),hours:Math.floor(left%86400000/3600000),minutes:Math.floor(left%3600000/60000),seconds:Math.floor(left%60000/1000)};
+    Object.entries(vals).forEach(([id,val])=>{const el=byId(id);if(el)el.textContent=String(val).padStart(2,'0');});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',paintLaunchCountdown);else paintLaunchCountdown();
+  window.setInterval(paintLaunchCountdown,1000);
+})();
+</script>
+
+
+<script>
+/* Page-wide petal drizzle: petals fall across the whole browser window. */
+(function () {
+  const layer = document.createElement('div');
+  layer.className = 'page-petal-layer';
+  layer.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(layer);
+
+  const palette = [
+    ['#fff0f5','#f6b7cc','#d96d91'],
+    ['#fff7ee','#f7d4d8','#df9da9'],
+    ['#ffeaf1','#f3a6bf','#cf5f83'],
+    ['#fff5df','#f6d8a7','#d9a35f']
+  ];
+  const count = window.matchMedia('(max-width: 760px)').matches ? 24 : 38;
+  for (let i = 0; i < count; i++) {
+    const petal = document.createElement('span');
+    petal.className = 'page-petal';
+    const colors = palette[i % palette.length];
+    const width = 9 + Math.random() * 13;
+    const duration = 7 + Math.random() * 9;
+    const delay = -(Math.random() * duration);
+    const drift = (Math.random() * 28 - 14).toFixed(1) + 'vw';
+    const driftEnd = (Math.random() * 45 - 22.5).toFixed(1) + 'vw';
+    const spin = (Math.random() * 520 + 180).toFixed(0) + 'deg';
+    const spinEnd = (Math.random() * 900 + 360).toFixed(0) + 'deg';
+    petal.style.setProperty('--petal-x', (Math.random() * 100).toFixed(2) + 'vw');
+    petal.style.setProperty('--petal-width', width.toFixed(1) + 'px');
+    petal.style.setProperty('--petal-height', (width * (1.35 + Math.random() * .55)).toFixed(1) + 'px');
+    petal.style.setProperty('--petal-duration', duration.toFixed(2) + 's');
+    petal.style.setProperty('--petal-delay', delay.toFixed(2) + 's');
+    petal.style.setProperty('--petal-drift', drift);
+    petal.style.setProperty('--petal-drift-end', driftEnd);
+    petal.style.setProperty('--petal-spin', spin);
+    petal.style.setProperty('--petal-spin-end', spinEnd);
+    petal.style.setProperty('--petal-opacity', (0.48 + Math.random() * .4).toFixed(2));
+    petal.style.setProperty('--petal-light', colors[0]);
+    petal.style.setProperty('--petal-main', colors[1]);
+    petal.style.setProperty('--petal-dark', colors[2]);
+    layer.appendChild(petal);
+  }
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const header = document.querySelector('.topbar');
+
+  if (!header) return;
+
+  function updateHeader() {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  }
+
+  window.addEventListener('scroll', updateHeader, { passive: true });
+  updateHeader();
+});
+</script>
+
+</body>
+</html>
